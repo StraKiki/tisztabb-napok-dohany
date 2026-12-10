@@ -1,0 +1,13 @@
+{
+  "appId": "app.tisztabbnapok.dohany",
+  "appName": "Tisztább napok – Dohány",
+  "webDir": "www",
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#123a5c"
+    },
+    "SystemBars": {
+      "insetsHandling": "css"
+    }
+  }
+}
