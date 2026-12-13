@@ -11,6 +11,8 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      UPLOAD_KEY_PASS: ${{ secrets.UPLOAD_KEY_PASS }}
     steps:
       - uses: actions/checkout@v4
 
@@ -83,6 +85,36 @@ jobs:
           name: tisztabb-napok-dohany-apk
           path: tisztabb-napok-dohany-1.0.${{ github.run_number }}.apk
 
+      - name: Play Store build (AAB)
+        if: env.UPLOAD_KEY_PASS != ''
+        run: |
+          sed -i 's/const PLAY=false;/const PLAY=true;/' www/index.html
+          grep -q 'const PLAY=true;' www/index.html
+          sed -i '/SCHEDULE_EXACT_ALARM/d' android/app/src/main/AndroidManifest.xml
+          npx cap sync android
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in keystore/upload.jks.enc -out "$RUNNER_TEMP/upload.jks" -pass env:UPLOAD_KEY_PASS
+          cat >> android/app/build.gradle <<'GRADLE'
+
+          android {
+              signingConfigs {
+                  release {
+                      storeFile file(System.getenv("UPLOAD_JKS"))
+                      storePassword System.getenv("UPLOAD_KEY_PASS")
+                      keyAlias "upload"
+                      keyPassword System.getenv("UPLOAD_KEY_PASS")
+                  }
+              }
+              buildTypes {
+                  release {
+                      signingConfig signingConfigs.release
+                  }
+              }
+          }
+          GRADLE
+          cd android && UPLOAD_JKS="$RUNNER_TEMP/upload.jks" ./gradlew bundleRelease --no-daemon
+          cd .. && cp android/app/build/outputs/bundle/release/app-release.aab tisztabb-napok-dohany-play-1.0.${{ github.run_number }}.aab
+          rm -f "$RUNNER_TEMP/upload.jks"
+
       - name: Release notes
         id: notes
         run: echo "msg=$(git log -1 --pretty=%s | tr -d '\r')" >> "$GITHUB_OUTPUT"
@@ -93,4 +125,6 @@ jobs:
           tag_name: v1.0.${{ github.run_number }}
           name: Tisztább napok – Dohány 1.0.${{ github.run_number }}
           body: ${{ steps.notes.outputs.msg }}
-          files: tisztabb-napok-dohany-1.0.${{ github.run_number }}.apk
+          files: |
+            tisztabb-napok-dohany-1.0.${{ github.run_number }}.apk
+            tisztabb-napok-dohany-play-1.0.${{ github.run_number }}.aab
