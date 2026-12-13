@@ -124,3 +124,14 @@ pl. egy hétvégi wellness	e.g. a spa weekend	bijv. een wellnessweekend
 vagy pontosan:	or exactly:	of precies:
 szál / nap	cigarettes / day	sigaretten / dag
 Cél: legfeljebb napi {0} szál.	Goal: at most {0} cigarettes a day.	Doel: maximaal {0} sigaretten per dag.
+Időpontok	Times	Tijdstippen
++ Időpont	+ Time	+ Tijdstip
+Időpont	Time	Tijdstip
+Nincs rögzített időpont.	No times recorded.	Geen tijdstippen vastgelegd.
+Válassz egy időpontot.	Pick a time.	Kies een tijdstip.
+Átlagos szünet a szálak között: {0}	Average gap between cigarettes: {0}	Gemiddelde pauze tussen sigaretten: {0}
+az utolsó óta: {0}	since the last one: {0}	sinds de laatste: {0}
+{0} ó {1} p	{0} h {1} min	{0} u {1} min
+{0} p	{0} min	{0} min
+Óránként	By hour	Per uur
+A legtöbbször {0}:00 és {1}:00 között gyújtasz rá.	You smoke most often between {0}:00 and {1}:00.	Je rookt het vaakst tussen {0}:00 en {1}:00.
