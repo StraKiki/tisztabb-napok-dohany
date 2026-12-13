@@ -1,6 +1,6 @@
 {
   "appId": "app.tisztabbnapok.dohany",
-  "appName": "Tisztább napok – Dohány",
+  "appName": "Clearer Days – Smoking",
   "webDir": "www",
   "plugins": {
     "LocalNotifications": {

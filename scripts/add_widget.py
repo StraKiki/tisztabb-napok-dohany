@@ -14,7 +14,7 @@ for f in (root / 'native' / 'res').rglob('*'):
 man = app / 'AndroidManifest.xml'
 m = man.read_text()
 if 'PottyWidget' not in m:
-    rec = '''        <receiver android:name=".PottyWidget" android:exported="false" android:label="Tisztább napok – Dohány">
+    rec = '''        <receiver android:name=".PottyWidget" android:exported="false" android:label="@string/app_name">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>

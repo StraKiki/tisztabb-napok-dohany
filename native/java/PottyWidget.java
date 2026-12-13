@@ -111,17 +111,23 @@ public class PottyWidget extends AppWidgetProvider {
         String name = d.optString("name", "Csipi");
         String lvl = d.optString("lvl", "");
 
+        String lang = d.optString("lang", "en");
+        int li = "hu".equals(lang) ? 0 : "nl".equals(lang) ? 2 : "de".equals(lang) ? 3 : "es".equals(lang) ? 4 : "fr".equals(lang) ? 5 : "pl".equals(lang) ? 6 : 1;
+        String[] tOpen = {"Nyisd meg egyszer az alkalmazást", "Open the app once", "Open de app één keer", "Öffne die App einmal", "Abre la app una vez", "Ouvre l’appli une fois", "Otwórz aplikację raz"};
+        String[] tClean = {"Ma tiszta nap 🌱", "Clean day today 🌱", "Vandaag een schone dag 🌱", "Heute freier Tag 🌱", "Hoy, día limpio 🌱", "Jour sans aujourd’hui 🌱", "Dziś czysty dzień 🌱"};
+        String[] tToday = {"Ma: ", "Today: ", "Vandaag: ", "Heute: ", "Hoy: ", "Aujourd’hui : ", "Dziś: "};
+        String[] tNone = {"Ma még nincs beírva", "Nothing logged today", "Vandaag nog niets ingevuld", "Heute noch nichts eingetragen", "Hoy aún no hay nada", "Rien de noté aujourd’hui", "Dziś brak wpisu"};
+        String[] tDays = {" nap", " days", " dagen", " Tage", " días", " jours", " dni"};
+        String[] tBtn = {"🌱 Tiszta", "🌱 Clean", "🌱 Schoon", "🌱 Frei", "🌱 Limpio", "🌱 Sans", "🌱 Czysty"};
         String status;
-        String lang = d.optString("lang", "hu");
-        boolean en = lang.equals("en"), nl = lang.equals("nl");
-        if (date.isEmpty()) status = en ? "Open the app once" : nl ? "Open de app één keer" : "Nyisd meg egyszer az alkalmazást";
-        else if (clean) status = en ? "Clean day today 🌱" : nl ? "Vandaag een schone dag 🌱" : "Ma tiszta nap 🌱";
-        else if (n > 0) status = en ? "Today: " + n + "×" : nl ? "Vandaag: " + n + "×" : "Ma: " + n + " alkalom";
-        else status = en ? "Nothing logged today" : nl ? "Vandaag nog niets ingevuld" : "Ma még nincs beírva";
+        if (date.isEmpty()) status = tOpen[li];
+        else if (clean) status = tClean[li];
+        else if (n > 0) status = tToday[li] + n + (li == 0 ? " alkalom" : "×");
+        else status = tNone[li];
 
         RemoteViews rv = new RemoteViews(ctx.getPackageName(), R.layout.widget_potty);
-        rv.setTextViewText(R.id.wStreak, "🔥 " + streak + (en ? " days" : nl ? " dagen" : " nap"));
-        rv.setTextViewText(R.id.wClean, en ? "🌱 Clean" : nl ? "🌱 Schoon" : "🌱 Tiszta");
+        rv.setTextViewText(R.id.wStreak, "🔥 " + streak + tDays[li]);
+        rv.setTextViewText(R.id.wClean, tBtn[li]);
         rv.setTextViewText(R.id.wStatus, status);
         rv.setTextViewText(R.id.wName, lvl.isEmpty() ? name : lvl);
         rv.setViewVisibility(R.id.wClean, (n > 0 || clean) ? View.GONE : View.VISIBLE);

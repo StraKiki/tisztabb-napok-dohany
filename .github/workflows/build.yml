@@ -34,6 +34,9 @@ jobs:
       - name: Home screen widget
         run: python3 scripts/add_widget.py
 
+      - name: Localized app names
+        run: python3 scripts/app_names.py
+
       - name: App icon and splash
         continue-on-error: true
         run: npx @capacitor/assets generate --android --iconBackgroundColor '#0f3f3b' --splashBackgroundColor '#0f3f3b' --splashBackgroundColorDark '#0f3f3b'
