@@ -74,14 +74,14 @@ jobs:
 
       - name: Rename APK
         run: |
-          cp android/app/build/outputs/apk/debug/app-debug.apk tisztabb-napok-dohany.apk
-          "$APKSIGNER" verify --print-certs tisztabb-napok-dohany.apk | grep SHA-256
+          cp android/app/build/outputs/apk/debug/app-debug.apk tisztabb-napok-dohany-1.0.${{ github.run_number }}.apk
+          "$APKSIGNER" verify --print-certs tisztabb-napok-dohany-1.0.${{ github.run_number }}.apk | grep SHA-256
           keytool -list -v -keystore keystore/debug.keystore -storepass android | grep SHA256
 
       - uses: actions/upload-artifact@v4
         with:
           name: tisztabb-napok-dohany-apk
-          path: tisztabb-napok-dohany.apk
+          path: tisztabb-napok-dohany-1.0.${{ github.run_number }}.apk
 
       - name: Release notes
         id: notes
@@ -93,4 +93,4 @@ jobs:
           tag_name: v1.0.${{ github.run_number }}
           name: Tisztább napok – Dohány 1.0.${{ github.run_number }}
           body: ${{ steps.notes.outputs.msg }}
-          files: tisztabb-napok-dohany.apk
+          files: tisztabb-napok-dohany-1.0.${{ github.run_number }}.apk
