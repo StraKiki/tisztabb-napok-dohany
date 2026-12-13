@@ -1,0 +1,100 @@
+{
+ "hu": {
+  "sos": [
+   "SOS",
+   "SOS – sóvárgás"
+  ],
+  "plus": [
+   "+1 szál",
+   "+1 szál"
+  ],
+  "clean": [
+   "Tiszta nap",
+   "Ma tiszta nap"
+  ]
+ },
+ "en": {
+  "sos": [
+   "SOS",
+   "SOS – craving"
+  ],
+  "plus": [
+   "+1 cigarette",
+   "+1 cigarette"
+  ],
+  "clean": [
+   "Clean day",
+   "Clean day today"
+  ]
+ },
+ "nl": {
+  "sos": [
+   "SOS",
+   "SOS – trek"
+  ],
+  "plus": [
+   "+1 sigaret",
+   "+1 sigaret"
+  ],
+  "clean": [
+   "Schone dag",
+   "Vandaag schoon"
+  ]
+ },
+ "de": {
+  "sos": [
+   "SOS",
+   "SOS – Verlangen"
+  ],
+  "plus": [
+   "+1 Zigarette",
+   "+1 Zigarette"
+  ],
+  "clean": [
+   "Freier Tag",
+   "Heute freier Tag"
+  ]
+ },
+ "es": {
+  "sos": [
+   "SOS",
+   "SOS – ganas"
+  ],
+  "plus": [
+   "+1 cigarrillo",
+   "+1 cigarrillo"
+  ],
+  "clean": [
+   "Día limpio",
+   "Hoy, día limpio"
+  ]
+ },
+ "fr": {
+  "sos": [
+   "SOS",
+   "SOS – envie"
+  ],
+  "plus": [
+   "+1 cigarette",
+   "+1 cigarette"
+  ],
+  "clean": [
+   "Jour sans",
+   "Jour sans aujourd’hui"
+  ]
+ },
+ "pl": {
+  "sos": [
+   "SOS",
+   "SOS – głód"
+  ],
+  "plus": [
+   "+1 papieros",
+   "+1 papieros"
+  ],
+  "clean": [
+   "Czysty dzień",
+   "Dziś czysty dzień"
+  ]
+ }
+}

@@ -37,6 +37,9 @@ jobs:
       - name: Localized app names
         run: python3 scripts/app_names.py
 
+      - name: App shortcuts
+        run: python3 scripts/shortcuts.py
+
       - name: App icon and splash
         continue-on-error: true
         run: npx @capacitor/assets generate --android --iconBackgroundColor '#0f3f3b' --splashBackgroundColor '#0f3f3b' --splashBackgroundColorDark '#0f3f3b'

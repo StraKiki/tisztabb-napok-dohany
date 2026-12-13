@@ -25,7 +25,6 @@ a keret felett	au-dessus de la limite
 📝 Jegyzet	📝 Note
 Koppints egy napra a beíráshoz vagy javításhoz.	Touche un jour pour le noter ou le modifier.
 tiszta nap a hónapban	jours sans ce mois-ci
-beírt nap	jours notés
 Hullámlovaglás	Surfer sur l’envie
 Most mennyire erős?	Quelle est son intensité en ce moment ?
 Indítsd az órát, és lent válassz valamit, amivel kitöltöd az időt.	Lance le minuteur et choisis ci-dessous de quoi occuper le temps.
@@ -176,7 +175,6 @@ Add meg a PIN-kódodat	Saisis ton code PIN
 Elfelejtettem	Code oublié
 Beállítások	Réglages
 Pötty. Koppints rá!	Pötty. Touche-le !
-Előző hónap	Mois précédent
 Következő hónap	Mois suivant
 Sóvárgás erőssége 1-től 10-ig	Intensité de l’envie de 1 à 10
 Gyűjtő játék	Jeu d’attrape
@@ -1123,3 +1121,72 @@ A lényeid 3D nyomtatott figuraként is megrendelhetők. A mérföldkő-lények 
 Megnézem	Voir
 Mérföldkő-kiadás	Édition d’étape
 A kódod:	Ton code :
+Még {0}	Encore {0}
+Visszatekintő	Rétrospective
+Animált összefoglaló a hónapodról vagy az egész utadról. Képként meg is oszthatod, ha szeretnéd.	Un résumé animé de ton mois ou de tout ton parcours. Tu peux le partager en image si tu veux.
+Animált összefoglaló a hónapodról, képként meg is oszthatod.	Un résumé animé de ton mois, à partager en image si tu veux.
+Ez a hónap	Ce mois-ci
+Előző hónap	Mois dernier
+Az egész utam	Tout mon parcours
+{0} – visszatekintő	{0} en rétrospective
+Az eddigi utad	Ton parcours jusqu’ici
+{0} napot naplóztál. Nézzük, mi történt!	Tu as noté {0} {p0|jour|jours}. Voyons ce qui s’est passé !
+Koppints a jobb oldalra a továbblépéshez, tartsd lenyomva a megállításhoz.	Touche à droite pour avancer, maintiens appuyé pour faire pause.
+tiszta nap	jours sans
+A leghosszabb sorozatod: {0} nap	Ta plus longue série : {0} {p0|jour|jours}
+kevesebb, mint az induláskor	de moins qu’au début
+Heti átlag: {0}, induláskor: {1}	Moyenne par semaine : {0}, au début : {1}
+heti átlag	moyenne par semaine
+Az őszinte napló már önmagában fejlődés.	Noter honnêtement, c’est déjà un progrès.
+legyőzött sóvárgás-hullám	vagues d’envie surmontées
+Minden legyőzött hullám erősebbé tesz.	Chaque vague surmontée te rend plus solide.
+maradt a zsebedben	restés dans ta poche
+Ez a célod {0}%-a: {1}	C’est {0} % de ton objectif : {1}
+Ez a célod {0}%-a.	C’est {0} % de ton objectif.
+Mintázatok	Tendances
+A legnehezebb nap: {0}	Le jour le plus dur : {0}
+Leggyakoribb kiváltó ok: {0}	Déclencheur le plus fréquent : {0}
+Erre érdemes B-tervet írni a Sóvárgás fülön.	Ça vaut la peine de prévoir un plan B dans l’onglet Envies.
+{0}: {1}. szint	{0} : niveau {1}
+{0} lecke	{0} {p0|leçon|leçons}
+{0} küldetés	{0} {p0|mission|missions}
+Ennyit fejlődtetek együtt.	Voilà tout le chemin parcouru ensemble.
+Nem kell tökéletesnek lenned.	La perfection n’est pas nécessaire.
+Ami számít: itt vagy, és figyelsz magadra. Ez a te utad.	Ce qui compte : tu es là, et tu prends soin de toi. C’est ton chemin.
+Megosztom képként	Partager en image
+A kép csak ezeket a számokat mutatja. Te döntöd el, kinek küldöd.	L’image ne montre que ces chiffres. C’est toi qui choisis à qui l’envoyer.
+Bezárás	Fermer
+Ehhez még kevés a beírt nap.	Pas encore assez de jours notés pour ça.
+A megosztás nem sikerült.	Le partage n’a pas fonctionné.
+Elkészült a visszatekintőd: {0}	Ta rétrospective est prête : {0}
+leghosszabb sorozat (nap)	plus longue série (jours)
+legyőzött hullám	vagues surmontées
+lecke kész	leçons terminées
+küldetés kész	missions accomplies
+beírt nap	jours notés
+Új mérföldkő a testedben	Nouvelle étape pour ton corps
+Mi változik a testedben?	Qu’est-ce qui change dans ton corps ?
+Az utolsó alkalom óta: {0}	Depuis la dernière fois : {0}
+Ha újra előfordul, az idővonal újraindul, de amit közben megtanultál, az megmarad.	Si ça arrive à nouveau, la frise repart de zéro, mais ce que tu as appris reste.
+Honnan tudjuk?	D’où viennent ces infos ?
+Átlagos tapasztalatok kutatásokból. Mindenkinél másképp alakul, és ez nem orvosi tanács.	Des résultats typiques issus de la recherche. Chacun est différent, et ceci n’est pas un avis médical.
+Az idővonal a dohányzásról szóló kutatásokon alapul. E-cigarettáról még kevesebb adat van, ezért itt csak a nikotinelvonásra vonatkozó rész látszik.	La frise repose sur des études sur le tabac. On a moins de données sur la vape, donc seule la partie sur le sevrage nicotinique s’affiche ici.
+20 perc	20 minutes
+A pulzusod és a vérnyomásod csökken.	Ton rythme cardiaque et ta tension baissent.
+8 óra	8 heures
+Csökken a vér nikotin- és szén-monoxid-szintje, nő az oxigénszint.	La nicotine et le monoxyde de carbone baissent dans le sang, l’oxygène remonte.
+12 óra	12 heures
+A vér szén-monoxid-szintje visszaáll a normálisra.	Le taux de monoxyde de carbone dans le sang redevient normal.
+2 nap	2 jours
+Az ízlelés és a szaglás javulni kezd.	Le goût et l’odorat commencent à s’améliorer.
+2–12 hét	2–12 semaines
+Javul a vérkeringés és a tüdőfunkció.	La circulation et la fonction pulmonaire s’améliorent.
+2–4 hét	2–4 semaines
+Az elvonással járó ingerlékenység, szorongás és alvászavar általában elmúlik.	L’irritabilité, l’anxiété et les troubles du sommeil liés au sevrage passent généralement.
+1–9 hónap	1–9 mois
+Csökken a köhögés és a légszomj.	La toux et l’essoufflement diminuent.
+1 év	1 an
+A szívkoszorúér-betegség többletkockázata nagyjából a felére csökken a dohányosokéhoz képest.	Ton risque supplémentaire de maladie coronarienne est environ moitié moindre que celui d’un fumeur.
+10 év	10 ans
+A tüdőrák kockázata nagyjából a felére csökken a dohányosokéhoz képest.	Ton risque de cancer du poumon tombe à environ la moitié de celui d’un fumeur.
+WHO; Amerikai Rákellenes Társaság (ACS); ír egészségügyi szolgálat (HSE); a WHO Kelet-mediterrán Regionális Irodája.	OMS ; American Cancer Society (ACS) ; Health Service Executive, Irlande (HSE) ; Bureau régional de l’OMS pour la Méditerranée orientale.

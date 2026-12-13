@@ -25,7 +25,6 @@ a keret felett	ponad limit
 📝 Jegyzet	📝 Notatka
 Koppints egy napra a beíráshoz vagy javításhoz.	Dotknij dnia, aby go zapisać lub edytować.
 tiszta nap a hónapban	czyste dni w tym miesiącu
-beírt nap	zapisane dni
 Hullámlovaglás	Surfowanie na fali
 Most mennyire erős?	Jak silny jest teraz?
 Indítsd az órát, és lent válassz valamit, amivel kitöltöd az időt.	Włącz minutnik i wybierz poniżej coś, czym wypełnisz czas.
@@ -176,7 +175,6 @@ Add meg a PIN-kódodat	Wpisz PIN
 Elfelejtettem	Nie pamiętam
 Beállítások	Ustawienia
 Pötty. Koppints rá!	Pötty. Dotknij go!
-Előző hónap	Poprzedni miesiąc
 Következő hónap	Następny miesiąc
 Sóvárgás erőssége 1-től 10-ig	Siła głodu od 1 do 10
 Gyűjtő játék	Gra w łapanie
@@ -1123,3 +1121,72 @@ A lényeid 3D nyomtatott figuraként is megrendelhetők. A mérföldkő-lények 
 Megnézem	Zobacz
 Mérföldkő-kiadás	Edycja milowa
 A kódod:	Twój kod:
+Még {0}	Jeszcze {0}
+Visszatekintő	Podsumowanie
+Animált összefoglaló a hónapodról vagy az egész utadról. Képként meg is oszthatod, ha szeretnéd.	Animowane podsumowanie twojego miesiąca albo całej drogi. Jeśli chcesz, możesz udostępnić je jako obraz.
+Animált összefoglaló a hónapodról, képként meg is oszthatod.	Animowane podsumowanie miesiąca, które możesz udostępnić jako obraz.
+Ez a hónap	Ten miesiąc
+Előző hónap	Poprzedni miesiąc
+Az egész utam	Cała moja droga
+{0} – visszatekintő	{0} – podsumowanie
+Az eddigi utad	Twoja dotychczasowa droga
+{0} napot naplóztál. Nézzük, mi történt!	Zapisane dni: {0}. Zobaczmy, co się działo!
+Koppints a jobb oldalra a továbblépéshez, tartsd lenyomva a megállításhoz.	Dotknij prawej strony, aby przejść dalej, przytrzymaj, aby zatrzymać.
+tiszta nap	czyste dni
+A leghosszabb sorozatod: {0} nap	Twoja najdłuższa seria: {0} {p0|dzień|dni|dni}
+kevesebb, mint az induláskor	mniej niż na starcie
+Heti átlag: {0}, induláskor: {1}	Średnio na tydzień: {0}, na starcie: {1}
+heti átlag	średnio na tydzień
+Az őszinte napló már önmagában fejlődés.	Szczere zapisywanie to już postęp.
+legyőzött sóvárgás-hullám	pokonane fale głodu
+Minden legyőzött hullám erősebbé tesz.	Każda pokonana fala dodaje ci sił.
+maradt a zsebedben	zostało w kieszeni
+Ez a célod {0}%-a: {1}	To {0}% twojego celu: {1}
+Ez a célod {0}%-a.	To {0}% twojego celu.
+Mintázatok	Wzorce
+A legnehezebb nap: {0}	Najtrudniejszy dzień: {0}
+Leggyakoribb kiváltó ok: {0}	Najczęstszy wyzwalacz: {0}
+Erre érdemes B-tervet írni a Sóvárgás fülön.	Warto mieć na to plan B w zakładce Głód.
+{0}: {1}. szint	{0}: poziom {1}
+{0} lecke	{0} {p0|lekcja|lekcje|lekcji}
+{0} küldetés	{0} {p0|zadanie|zadania|zadań}
+Ennyit fejlődtetek együtt.	Tyle razem urośliście.
+Nem kell tökéletesnek lenned.	Perfekcja nie jest potrzebna.
+Ami számít: itt vagy, és figyelsz magadra. Ez a te utad.	Liczy się to, że tu jesteś i dbasz o siebie. To twoja droga.
+Megosztom képként	Udostępnij jako obraz
+A kép csak ezeket a számokat mutatja. Te döntöd el, kinek küldöd.	Obraz pokazuje tylko te liczby. Ty decydujesz, komu go wyślesz.
+Bezárás	Zamknij
+Ehhez még kevés a beírt nap.	Za mało zapisanych dni, żeby to pokazać.
+A megosztás nem sikerült.	Nie udało się udostępnić.
+Elkészült a visszatekintőd: {0}	Twoje podsumowanie jest gotowe: {0}
+leghosszabb sorozat (nap)	najdłuższa seria (dni)
+legyőzött hullám	pokonane fale
+lecke kész	ukończone lekcje
+küldetés kész	wykonane zadania
+beírt nap	zapisane dni
+Új mérföldkő a testedben	Nowy kamień milowy dla twojego ciała
+Mi változik a testedben?	Co się zmienia w twoim ciele?
+Az utolsó alkalom óta: {0}	Od ostatniego razu: {0}
+Ha újra előfordul, az idővonal újraindul, de amit közben megtanultál, az megmarad.	Jeśli to się powtórzy, oś czasu zacznie się od nowa, ale to, czego się nauczysz, zostaje.
+Honnan tudjuk?	Skąd to wiemy?
+Átlagos tapasztalatok kutatásokból. Mindenkinél másképp alakul, és ez nem orvosi tanács.	Typowe wyniki badań. U każdego wygląda to inaczej i nie jest to porada medyczna.
+Az idővonal a dohányzásról szóló kutatásokon alapul. E-cigarettáról még kevesebb adat van, ezért itt csak a nikotinelvonásra vonatkozó rész látszik.	Oś czasu opiera się na badaniach o paleniu. O e-papierosach jest mniej danych, więc widać tu tylko część o odstawieniu nikotyny.
+20 perc	20 minut
+A pulzusod és a vérnyomásod csökken.	Spada tętno i ciśnienie krwi.
+8 óra	8 godzin
+Csökken a vér nikotin- és szén-monoxid-szintje, nő az oxigénszint.	Spada poziom nikotyny i tlenku węgla we krwi, rośnie poziom tlenu.
+12 óra	12 godzin
+A vér szén-monoxid-szintje visszaáll a normálisra.	Poziom tlenku węgla we krwi wraca do normy.
+2 nap	2 dni
+Az ízlelés és a szaglás javulni kezd.	Smak i węch zaczynają się poprawiać.
+2–12 hét	2–12 tygodni
+Javul a vérkeringés és a tüdőfunkció.	Poprawia się krążenie i praca płuc.
+2–4 hét	2–4 tygodnie
+Az elvonással járó ingerlékenység, szorongás és alvászavar általában elmúlik.	Drażliwość, niepokój i kłopoty ze snem związane z odstawieniem zwykle mijają.
+1–9 hónap	1–9 miesięcy
+Csökken a köhögés és a légszomj.	Zmniejsza się kaszel i duszność.
+1 év	1 rok
+A szívkoszorúér-betegség többletkockázata nagyjából a felére csökken a dohányosokéhoz képest.	Dodatkowe ryzyko choroby wieńcowej jest mniej więcej o połowę mniejsze niż u palacza.
+10 év	10 lat
+A tüdőrák kockázata nagyjából a felére csökken a dohányosokéhoz képest.	Ryzyko raka płuc spada mniej więcej do połowy ryzyka palacza.
+WHO; Amerikai Rákellenes Társaság (ACS); ír egészségügyi szolgálat (HSE); a WHO Kelet-mediterrán Regionális Irodája.	WHO; American Cancer Society (ACS); Health Service Executive, Irlandia (HSE); Biuro Regionalne WHO dla Wschodniego Śródziemnomorza.

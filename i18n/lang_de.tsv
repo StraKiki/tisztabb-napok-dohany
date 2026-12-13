@@ -25,7 +25,6 @@ a keret felett	über dem Limit
 📝 Jegyzet	📝 Notiz
 Koppints egy napra a beíráshoz vagy javításhoz.	Tippe auf einen Tag, um ihn einzutragen oder zu ändern.
 tiszta nap a hónapban	freie Tage in diesem Monat
-beírt nap	eingetragene Tage
 Hullámlovaglás	Wellenreiten
 Most mennyire erős?	Wie stark ist es gerade?
 Indítsd az órát, és lent válassz valamit, amivel kitöltöd az időt.	Starte den Timer und such dir unten etwas aus, um die Zeit zu füllen.
@@ -176,7 +175,6 @@ Add meg a PIN-kódodat	Gib deine PIN ein
 Elfelejtettem	Vergessen
 Beállítások	Einstellungen
 Pötty. Koppints rá!	Pötty. Tipp ihn an!
-Előző hónap	Vorheriger Monat
 Következő hónap	Nächster Monat
 Sóvárgás erőssége 1-től 10-ig	Stärke des Verlangens von 1 bis 10
 Gyűjtő játék	Fangspiel
@@ -1123,3 +1121,72 @@ A lényeid 3D nyomtatott figuraként is megrendelhetők. A mérföldkő-lények 
 Megnézem	Ansehen
 Mérföldkő-kiadás	Meilenstein-Edition
 A kódod:	Dein Code:
+Még {0}	Noch {0}
+Visszatekintő	Rückblick
+Animált összefoglaló a hónapodról vagy az egész utadról. Képként meg is oszthatod, ha szeretnéd.	Eine animierte Zusammenfassung deines Monats oder deines ganzen Weges. Wenn du magst, kannst du sie als Bild teilen.
+Animált összefoglaló a hónapodról, képként meg is oszthatod.	Eine animierte Zusammenfassung deines Monats, auch als Bild teilbar.
+Ez a hónap	Dieser Monat
+Előző hónap	Letzter Monat
+Az egész utam	Mein ganzer Weg
+{0} – visszatekintő	{0} im Rückblick
+Az eddigi utad	Dein bisheriger Weg
+{0} napot naplóztál. Nézzük, mi történt!	Du hast {0} {p0|Tag|Tage} eingetragen. Schauen wir, was passiert ist!
+Koppints a jobb oldalra a továbblépéshez, tartsd lenyomva a megállításhoz.	Tippe rechts, um weiterzugehen, halte gedrückt zum Anhalten.
+tiszta nap	freie Tage
+A leghosszabb sorozatod: {0} nap	Deine längste Serie: {0} {p0|Tag|Tage}
+kevesebb, mint az induláskor	weniger als zu Beginn
+Heti átlag: {0}, induláskor: {1}	Wochendurchschnitt: {0}, zu Beginn: {1}
+heti átlag	Wochendurchschnitt
+Az őszinte napló már önmagában fejlődés.	Ehrlich mitschreiben ist schon ein Fortschritt.
+legyőzött sóvárgás-hullám	überstandene Verlangenswellen
+Minden legyőzött hullám erősebbé tesz.	Jede überstandene Welle macht dich stärker.
+maradt a zsebedben	blieben in deiner Tasche
+Ez a célod {0}%-a: {1}	Das sind {0} % deines Ziels: {1}
+Ez a célod {0}%-a.	Das sind {0} % deines Ziels.
+Mintázatok	Muster
+A legnehezebb nap: {0}	Schwierigster Tag: {0}
+Leggyakoribb kiváltó ok: {0}	Häufigster Auslöser: {0}
+Erre érdemes B-tervet írni a Sóvárgás fülön.	Dafür lohnt sich ein Plan B im Tab „Verlangen“.
+{0}: {1}. szint	{0}: Level {1}
+{0} lecke	{0} {p0|Lektion|Lektionen}
+{0} küldetés	{0} {p0|Aufgabe|Aufgaben}
+Ennyit fejlődtetek együtt.	So viel seid ihr zusammen gewachsen.
+Nem kell tökéletesnek lenned.	Du musst nicht perfekt sein.
+Ami számít: itt vagy, és figyelsz magadra. Ez a te utad.	Was zählt: Du bist hier und achtest auf dich. Das ist dein Weg.
+Megosztom képként	Als Bild teilen
+A kép csak ezeket a számokat mutatja. Te döntöd el, kinek küldöd.	Das Bild zeigt nur diese Zahlen. Du entscheidest, wer es bekommt.
+Bezárás	Schließen
+Ehhez még kevés a beírt nap.	Dafür sind noch zu wenige Tage eingetragen.
+A megosztás nem sikerült.	Teilen hat nicht geklappt.
+Elkészült a visszatekintőd: {0}	Dein Rückblick ist fertig: {0}
+leghosszabb sorozat (nap)	längste Serie (Tage)
+legyőzött hullám	überstandene Wellen
+lecke kész	Lektionen erledigt
+küldetés kész	Aufgaben erledigt
+beírt nap	eingetragene Tage
+Új mérföldkő a testedben	Neuer Meilenstein für deinen Körper
+Mi változik a testedben?	Was verändert sich in deinem Körper?
+Az utolsó alkalom óta: {0}	Seit dem letzten Mal: {0}
+Ha újra előfordul, az idővonal újraindul, de amit közben megtanultál, az megmarad.	Passiert es wieder, beginnt die Zeitleiste neu, aber was du gelernt hast, bleibt.
+Honnan tudjuk?	Woher wissen wir das?
+Átlagos tapasztalatok kutatásokból. Mindenkinél másképp alakul, és ez nem orvosi tanács.	Typische Ergebnisse aus der Forschung. Bei jedem verläuft es anders, und das ist kein ärztlicher Rat.
+Az idővonal a dohányzásról szóló kutatásokon alapul. E-cigarettáról még kevesebb adat van, ezért itt csak a nikotinelvonásra vonatkozó rész látszik.	Die Zeitleiste beruht auf Forschung zum Rauchen. Zum Dampfen gibt es weniger Daten, daher siehst du hier nur den Teil zum Nikotinentzug.
+20 perc	20 Minuten
+A pulzusod és a vérnyomásod csökken.	Puls und Blutdruck sinken.
+8 óra	8 Stunden
+Csökken a vér nikotin- és szén-monoxid-szintje, nő az oxigénszint.	Nikotin und Kohlenmonoxid im Blut sinken, der Sauerstoff steigt.
+12 óra	12 Stunden
+A vér szén-monoxid-szintje visszaáll a normálisra.	Der Kohlenmonoxidgehalt im Blut ist wieder normal.
+2 nap	2 Tage
+Az ízlelés és a szaglás javulni kezd.	Geschmack und Geruchssinn werden langsam besser.
+2–12 hét	2–12 Wochen
+Javul a vérkeringés és a tüdőfunkció.	Durchblutung und Lungenfunktion verbessern sich.
+2–4 hét	2–4 Wochen
+Az elvonással járó ingerlékenység, szorongás és alvászavar általában elmúlik.	Reizbarkeit, Unruhe und Schlafprobleme durch den Entzug gehen meist vorbei.
+1–9 hónap	1–9 Monate
+Csökken a köhögés és a légszomj.	Husten und Kurzatmigkeit nehmen ab.
+1 év	1 Jahr
+A szívkoszorúér-betegség többletkockázata nagyjából a felére csökken a dohányosokéhoz képest.	Dein zusätzliches Risiko für eine koronare Herzkrankheit ist etwa halb so groß wie bei Rauchenden.
+10 év	10 Jahre
+A tüdőrák kockázata nagyjából a felére csökken a dohányosokéhoz képest.	Dein Lungenkrebsrisiko sinkt auf etwa die Hälfte des Risikos von Rauchenden.
+WHO; Amerikai Rákellenes Társaság (ACS); ír egészségügyi szolgálat (HSE); a WHO Kelet-mediterrán Regionális Irodája.	WHO; American Cancer Society (ACS); Health Service Executive, Irland (HSE); WHO-Regionalbüro für den östlichen Mittelmeerraum.

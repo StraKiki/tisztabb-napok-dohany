@@ -25,7 +25,6 @@ a keret felett	por encima del límite
 📝 Jegyzet	📝 Nota
 Koppints egy napra a beíráshoz vagy javításhoz.	Toca un día para registrarlo o editarlo.
 tiszta nap a hónapban	días limpios este mes
-beírt nap	días registrados
 Hullámlovaglás	Surfear el impulso
 Most mennyire erős?	¿Qué fuerza tienen ahora mismo?
 Indítsd az órát, és lent válassz valamit, amivel kitöltöd az időt.	Inicia el temporizador y elige algo de abajo para llenar el tiempo.
@@ -176,7 +175,6 @@ Add meg a PIN-kódodat	Introduce tu PIN
 Elfelejtettem	Lo he olvidado
 Beállítások	Ajustes
 Pötty. Koppints rá!	Pötty. ¡Tócalo!
-Előző hónap	Mes anterior
 Következő hónap	Mes siguiente
 Sóvárgás erőssége 1-től 10-ig	Fuerza de las ganas del 1 al 10
 Gyűjtő játék	Juego de atrapar
@@ -1123,3 +1121,72 @@ A lényeid 3D nyomtatott figuraként is megrendelhetők. A mérföldkő-lények 
 Megnézem	Ver
 Mérföldkő-kiadás	Edición de hito
 A kódod:	Tu código:
+Még {0}	Faltan {0}
+Visszatekintő	Resumen
+Animált összefoglaló a hónapodról vagy az egész utadról. Képként meg is oszthatod, ha szeretnéd.	Un resumen animado de tu mes o de todo tu camino. Si quieres, puedes compartirlo como imagen.
+Animált összefoglaló a hónapodról, képként meg is oszthatod.	Un resumen animado de tu mes que puedes compartir como imagen.
+Ez a hónap	Este mes
+Előző hónap	Mes anterior
+Az egész utam	Todo mi camino
+{0} – visszatekintő	{0} en resumen
+Az eddigi utad	Tu camino hasta ahora
+{0} napot naplóztál. Nézzük, mi történt!	Registraste {0} {p0|día|días}. ¡Veamos qué pasó!
+Koppints a jobb oldalra a továbblépéshez, tartsd lenyomva a megállításhoz.	Toca a la derecha para avanzar y mantén pulsado para pausar.
+tiszta nap	días limpios
+A leghosszabb sorozatod: {0} nap	Tu racha más larga: {0} {p0|día|días}
+kevesebb, mint az induláskor	menos que al empezar
+Heti átlag: {0}, induláskor: {1}	Media semanal: {0}; al empezar: {1}
+heti átlag	media semanal
+Az őszinte napló már önmagában fejlődés.	Registrar con sinceridad ya es un avance.
+legyőzött sóvárgás-hullám	olas de ganas superadas
+Minden legyőzött hullám erősebbé tesz.	Cada ola que superas te hace más fuerte.
+maradt a zsebedben	se quedaron en tu bolsillo
+Ez a célod {0}%-a: {1}	Es el {0} % de tu meta: {1}
+Ez a célod {0}%-a.	Es el {0} % de tu meta.
+Mintázatok	Patrones
+A legnehezebb nap: {0}	El día más difícil: {0}
+Leggyakoribb kiváltó ok: {0}	Desencadenante más común: {0}
+Erre érdemes B-tervet írni a Sóvárgás fülön.	Vale la pena preparar un plan B en la pestaña Ganas.
+{0}: {1}. szint	{0}: nivel {1}
+{0} lecke	{0} {p0|lección|lecciones}
+{0} küldetés	{0} {p0|misión|misiones}
+Ennyit fejlődtetek együtt.	Esto es lo que habéis crecido juntos.
+Nem kell tökéletesnek lenned.	La perfección no hace falta.
+Ami számít: itt vagy, és figyelsz magadra. Ez a te utad.	Lo que importa: estás aquí y te cuidas. Este es tu camino.
+Megosztom képként	Compartir como imagen
+A kép csak ezeket a számokat mutatja. Te döntöd el, kinek küldöd.	La imagen solo muestra estas cifras. Tú decides a quién se la envías.
+Bezárás	Cerrar
+Ehhez még kevés a beírt nap.	Aún hay pocos días registrados para esto.
+A megosztás nem sikerült.	No se pudo compartir.
+Elkészült a visszatekintőd: {0}	Tu resumen está listo: {0}
+leghosszabb sorozat (nap)	racha más larga (días)
+legyőzött hullám	olas superadas
+lecke kész	lecciones hechas
+küldetés kész	misiones cumplidas
+beírt nap	días registrados
+Új mérföldkő a testedben	Nuevo hito en tu cuerpo
+Mi változik a testedben?	¿Qué cambia en tu cuerpo?
+Az utolsó alkalom óta: {0}	Desde la última vez: {0}
+Ha újra előfordul, az idővonal újraindul, de amit közben megtanultál, az megmarad.	Si vuelve a pasar, la línea de tiempo se reinicia, pero lo que has aprendido se queda contigo.
+Honnan tudjuk?	¿Cómo lo sabemos?
+Átlagos tapasztalatok kutatásokból. Mindenkinél másképp alakul, és ez nem orvosi tanács.	Resultados habituales de la investigación. Cada persona es distinta y esto no es consejo médico.
+Az idővonal a dohányzásról szóló kutatásokon alapul. E-cigarettáról még kevesebb adat van, ezért itt csak a nikotinelvonásra vonatkozó rész látszik.	La línea de tiempo se basa en estudios sobre fumar. Sobre el vapeo hay menos datos, así que aquí solo ves la parte de la abstinencia de nicotina.
+20 perc	20 minutos
+A pulzusod és a vérnyomásod csökken.	Bajan el pulso y la presión arterial.
+8 óra	8 horas
+Csökken a vér nikotin- és szén-monoxid-szintje, nő az oxigénszint.	Bajan la nicotina y el monóxido de carbono en la sangre, y sube el oxígeno.
+12 óra	12 horas
+A vér szén-monoxid-szintje visszaáll a normálisra.	El monóxido de carbono en la sangre vuelve a la normalidad.
+2 nap	2 días
+Az ízlelés és a szaglás javulni kezd.	El gusto y el olfato empiezan a mejorar.
+2–12 hét	2–12 semanas
+Javul a vérkeringés és a tüdőfunkció.	Mejoran la circulación y la función pulmonar.
+2–4 hét	2–4 semanas
+Az elvonással járó ingerlékenység, szorongás és alvászavar általában elmúlik.	La irritabilidad, la ansiedad y los problemas de sueño de la abstinencia suelen pasar.
+1–9 hónap	1–9 meses
+Csökken a köhögés és a légszomj.	Disminuyen la tos y la falta de aire.
+1 év	1 año
+A szívkoszorúér-betegség többletkockázata nagyjából a felére csökken a dohányosokéhoz képest.	Tu riesgo adicional de enfermedad coronaria es más o menos la mitad que el de quien sigue fumando.
+10 év	10 años
+A tüdőrák kockázata nagyjából a felére csökken a dohányosokéhoz képest.	Tu riesgo de cáncer de pulmón baja a más o menos la mitad que el de un fumador.
+WHO; Amerikai Rákellenes Társaság (ACS); ír egészségügyi szolgálat (HSE); a WHO Kelet-mediterrán Regionális Irodája.	OMS; American Cancer Society (ACS); Health Service Executive de Irlanda (HSE); Oficina Regional de la OMS para el Mediterráneo Oriental.
