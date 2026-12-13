@@ -671,7 +671,7 @@ let S;
 try{S=JSON.parse(localStorage.getItem('tn-state')||'null')||DEF}catch(e){S=DEF}
 /* ---------- Közös lények (Clearer Days) ---------- */
 /* PETS: id -> [név HU, alap szín, has, sötét, sötétebb, csoport]  csoport: 'start' | 'collect' */
-const BILLING=false,FIGS=false,SHOP='https://creatureforgestudio.com';
+const BILLING=false,FIGS=false,SHOP='https://clearerdays.app';
 function isSup(){try{return !!(S&&S.sup&&S.sup.t)}catch(e){return false}}
 const PETS={
  potty:['Pötty','#7fd8c0','#c4f1e3','#5cc4a8','#4fb59a','start'],
@@ -1761,7 +1761,7 @@ function paintFigs(){const c=$('figCard');if(!c)return;if(!FIGS){c.remove();retu
   $('figGrid').innerHTML=PET_ORDER.filter(id=>PETS[id][5]!=='sup'||isSup()).map(id=>{const own=S.pets.includes(id),sp=PETS[id][5]!=='start';
     const sub=sp?(own?tr('Mérföldkő-kiadás')+'<br>'+tr('A kódod:')+' <b style="user-select:all">'+figCode(id)+'</b>':'🔒 '+tr(PCOND[id][1])):tr('Megnézem');
     return `<button class="pt ${sp&&!own?'lk':''}" data-fig="${id}" data-opet="1" ${sp&&!own?'disabled':''}><svg viewBox="0 0 200 200">${petSvg(id,sp?5:3,own?'happy':'')}</svg><b>${petName(id)}</b><small>${sub}</small></button>`}).join('')}
-document.addEventListener('click',ev=>{const b=ev.target.closest('[data-fig]');if(!b||b.disabled)return;const id=b.dataset.fig,sp=PETS[id][5]!=='start';window.open(SHOP+'/products/clearer-days-'+id+(sp?'-special?code='+figCode(id):''),'_blank')});
+document.addEventListener('click',ev=>{const b=ev.target.closest('[data-fig]');if(!b||b.disabled)return;const id=b.dataset.fig,sp=PETS[id][5]!=='start';window.open(SHOP+'/figurines.html?lang='+LANG+'&pet='+id+(sp?'&code='+figCode(id):''),'_blank')});
 paintSup();paintFigs();
 /* ---------- segítség országonként ---------- */
 const HELPC={
