@@ -451,6 +451,17 @@ details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;f
 .boxrow{display:flex;gap:16px;align-items:center}.gift{font-size:60px;line-height:1}.gift.shake{animation:shake .7s}
 @keyframes shake{20%{transform:rotate(-14deg)}40%{transform:rotate(14deg) scale(1.15)}60%{transform:rotate(-10deg)}80%{transform:rotate(8deg) scale(1.2)}}
 .budl{display:grid;gap:8px;margin-top:12px}.bud{display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:14px;background:#0000000a}.bud .be{font-size:30px;line-height:1}.bud b{display:block}.bud .x{margin-left:auto}
+.room .plant.p2{right:auto;left:5%;bottom:27%;font-size:28px}
+.room.hab-water{background:linear-gradient(180deg,#a8e2ff 0%,#6cc3ee 68%,#f0d7a2 68%)}.room.hab-water.rs-night,.room.hab-water.rs-eve{background:linear-gradient(180deg,#5f9fc9 0%,#3d7fb0 68%,#bfa878 68%)}
+.room.hab-water .win{border-radius:50%;width:24%;height:auto;aspect-ratio:1;border:7px solid #c9a46a;background:radial-gradient(circle at 35% 35%,#e6f7ff,#8fd3ff)}.room.hab-water .win::after,.room.hab-water .win i,.room.hab-water .lamp{display:none}
+.room.hab-water .rug{background:radial-gradient(ellipse,#e8c78d 0 50%,#d9b273 51% 62%,#e8c78d 63%)}
+.room.hab-nest{background:linear-gradient(180deg,#dff1ff 0 66%,#b98d5e 66%)}.room.hab-nest.rs-night,.room.hab-nest.rs-eve{background:linear-gradient(180deg,#c3d5e6 0 66%,#9a7449 66%)}.room.hab-nest .rug{background:radial-gradient(ellipse,#e6c98f 0 40%,#c9a25e 41% 58%,#e6c98f 59%)}
+.room.hab-bamboo{background:linear-gradient(180deg,#e3f3d6 0 66%,#b7d19a 66%)}.room.hab-bamboo.rs-night,.room.hab-bamboo.rs-eve{background:linear-gradient(180deg,#c5d8b8 0 66%,#94b078 66%)}.room.hab-bamboo .lamp::after{background:#e8504a;border-radius:50%;height:30px;bottom:-26px}.room.hab-bamboo .rug{background:radial-gradient(ellipse,#f3ead2 0 45%,#dccfa8 46% 60%,#f3ead2 61%)}
+.room.hab-meadow,.room.hab-jungle{background:linear-gradient(180deg,#bfe6ff 0%,#e9f7ff 64%,#8fcf73 64%)}.room.hab-meadow.rs-night,.room.hab-jungle.rs-night{background:linear-gradient(180deg,#14284a 0%,#2b4a78 64%,#3f7a45 64%)}.room.hab-meadow.rs-eve,.room.hab-meadow.rs-dawn,.room.hab-jungle.rs-eve,.room.hab-jungle.rs-dawn{background:linear-gradient(180deg,#f4a877 0%,#ffe0b5 64%,#7fbf66 64%)}
+.room.hab-meadow .win,.room.hab-jungle .win{border:0;background:none!important;box-shadow:none;overflow:visible}.room.hab-meadow .win::after,.room.hab-jungle .win::after,.room.hab-meadow .lamp,.room.hab-jungle .lamp{display:none}.room.hab-meadow .win i,.room.hab-jungle .win i{left:20%;right:auto;width:40%}
+.room.hab-meadow .rug{background:radial-gradient(ellipse,#8fd3ff 0 50%,#6cbdf0 51% 64%,#bfe6ff 65%)}
+.room.hab-jungle{background:linear-gradient(180deg,#9fdcc0 0%,#d6f3df 64%,#5fae5a 64%)}.room.hab-jungle .rug{background:radial-gradient(ellipse,#e2c58c 0 50%,#cdaa68 51% 64%,#e2c58c 65%)}
+.room.hab-cave{background:linear-gradient(180deg,#4a3a6b 0 66%,#2e2346 66%)}.room.hab-cave.rs-night{background:linear-gradient(180deg,#352a50 0 66%,#211935 66%)}.room.hab-cave .win{border-radius:50% 50% 10px 10px;border-color:#2e2346}.room.hab-cave .win::after{display:none}.room.hab-cave .lamp{display:none}.room.hab-cave .rug{background:radial-gradient(ellipse,#ffd36e 0 30%,#e0a520 31% 52%,#7a5a2a 53%)}
 </style>
 <div class="tab" data-tab="potty" hidden><main class="band"><div class="wrap">
 <div class="seg" id="pseg"><button data-ps="pet" class="on">🐣 Pötty</button><button data-ps="games">🎮 Játékok</button><button data-ps="badges">🏅 Kitűzők</button></div>
@@ -812,6 +823,7 @@ function petSvg(sp,st,mood,opt){
   let z='';if(mood==='sleep')z=`<text class="zz" x="${X+r*.7}" y="${cy-r*.7}">z</text><text class="zz" x="${X+r*.85}" y="${cy-r*.95}" style="animation-delay:1.2s;font-size:14px">z</text>`;
   return s+`<g class="bob">${g}</g>`+z}
 
+const HAB={potty:['home','🪴',''],cica:['home','🪴','🧶'],kutya:['home','🪴','🦴'],nyul:['home','🪴','🥕'],hori:['home','🪴','🌻'],csipi:['nest','🪴','🪺'],bubi:['water','🌿','🪸'],balna:['water','🌿','🐚'],axo:['water','🌿','🪸'],panda:['bamboo','🎋','🎍'],capy:['meadow','🌾','🍊'],vizilo:['meadow','🌾','🪷'],gekko:['jungle','🌴','🌿'],dino:['jungle','🌴','🥚'],sarkany:['cave','🔥','💎']};
 const PETN={potty:['Pötty','Pip','Pip'],csipi:['Csipi','Chirpy','Tjilp'],bubi:['Bubi','Bubbles','Bubbel'],cica:['Cica','Kitty','Poes'],kutya:['Kutya','Puppy','Hondje'],nyul:['Nyuszi','Bunny','Konijn'],panda:['Panda','Panda','Panda'],hori:['Hörcsög','Hamster','Hamster'],capy:['Kapibara','Capybara','Capibara'],axo:['Axolotl','Axolotl','Axolotl'],gekko:['Gekkó','Gecko','Gekko'],vizilo:['Víziló','Hippo','Nijlpaard'],balna:['Bálna','Whale','Walvis'],dino:['Dínó','Dino','Dino'],sarkany:['Sárkány','Dragon','Draak']};
 const petName=id=>PETN[id][LANG==='hu'?0:LANG==='nl'?2:1];
 const curPet=()=>PETS[S.pet]?S.pet:DEFPET;
@@ -855,7 +867,7 @@ const nightSleep=()=>{const h=hour();return(h>=22||h<6)&&Date.now()>wakeUntil};
 function roomMood(C){if(C.st===0)return'curious';const P=pn();if(P.sl||nightSleep())return'sleep';const lo=needLow();if(lo)return'sad';return P.j>75?'happy':'curious'}
 let hmTalk=0;
 function paintHome(){const C=calc(),P=pn(),egg=C.st===0,m=roomMood(C),r=$('room');if(!r)return;
-  r.className='room rs-'+skyOf(hour())+(m==='sleep'&&!egg?' dark':'');$('rpet').innerHTML=svg(C.st,m);$('rpet').classList.toggle('sleep',m==='sleep');
+  {const H=HAB[curPet()]||HAB.potty;r.className='room rs-'+skyOf(hour())+' hab-'+H[0]+(m==='sleep'&&!egg?' dark':'');const pl=r.querySelectorAll('.plant');if(pl[0]&&pl[0].textContent!==H[1])pl[0].textContent=H[1];let p2=pl[1];if(!p2){p2=document.createElement('div');p2.className='plant p2';r.appendChild(p2)}if(p2.textContent!==H[2])p2.textContent=H[2]}$('rpet').innerHTML=svg(C.st,m);$('rpet').classList.toggle('sleep',m==='sleep');
   $('needs').hidden=egg;$('acts').hidden=egg;$('eggTip').hidden=!egg;
   $('needs').innerHTML=NEEDS.map(([k,ic,l])=>{const v=Math.round(P[k]);return `<div class="need${v<35?' low':''}"><span class="ni">${ic}</span><span class="nl">${l}</span><div class="nb"><i style="width:${v}%"></i></div><b>${v}%</b></div>`}).join('');
   $('aSleep').innerHTML=P.sl?'<span>☀️</span>Ébresztés':'<span>💤</span>Alvás';const t=treats(C);$('aFeed').innerHTML=`<span>🍓</span>Etetés${t?` <small>${t}</small>`:''}`;
