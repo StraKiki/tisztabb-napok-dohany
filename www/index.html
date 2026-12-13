@@ -513,6 +513,7 @@ details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;f
 <style>
 .rem{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
 .rem input[type=checkbox]{width:26px;height:26px;accent-color:var(--teal)}.rem b{display:block}.rem small{color:var(--mut);font-size:13px}
+nav button{min-width:0}html:lang(de) nav button,html:lang(es) nav button,html:lang(fr) nav button,html:lang(pl) nav button{font-size:10px;letter-spacing:-.01em}
 </style>
 <div class="tab" data-tab="beall" hidden><main class="band"><div class="wrap">
 <section class="card">
@@ -1708,10 +1709,12 @@ const HELPC={
  PL:[['ad','Ogólnopolski Telefon Zaufania Uzależnienia','800 199 990'],['s','Telefoniczna Poradnia Pomocy Palącym','801 108 108 · 22 211 80 15 · jakrzucicpalenie.pl'],['t','116sos.pl','116 123']],
  HU:[['s','Leszokást támogató telefonszolgálat','06-80-44-20-44'],['t','Lelki Elsősegély','116-123']],
  GB:[['a','Drinkline','0300 123 1110'],['d','FRANK','0300 123 6600 · talktofrank.com'],['s','NHS Smokefree (England)','0300 123 1044'],['t','Samaritans','116 123']],
- US:[['ad','SAMHSA National Helpline','1-800-662-4357 · findtreatment.gov'],['s','1-800-QUIT-NOW','1-800-784-8669 · smokefree.gov'],['t','988 Suicide & Crisis Lifeline','988']]};
+ US:[['ad','SAMHSA National Helpline','1-800-662-4357 · findtreatment.gov'],['s','1-800-QUIT-NOW','1-800-784-8669 · smokefree.gov'],['t','988 Suicide & Crisis Lifeline','988']],
+ IE:[['ad','HSE Drugs & Alcohol Helpline','1800 459 459 · drugs.ie'],['s','HSE Quit','quit.ie'],['t','Samaritans','116 123']],
+ CH:[['ad','SafeZone','safezone.ch'],['s','Rauchstopplinie / Ligne stop-tabac','0848 000 181 · stopsmoking.ch'],['t','Die Dargebotene Hand / La Main Tendue','143']]};
 const HELPE={GB:'999',US:'911'};
 const HELPK={a:'alkohol: információ és tanácsadás',d:'drogok: információ és tanácsadás',s:'segítség a leszokáshoz',t:'lelki segélyvonal'};
-const HELPTZ={'Europe/Amsterdam':'NL','Europe/Brussels':'BE','Europe/Berlin':'DE','Europe/Busingen':'DE','Europe/Vienna':'AT','Europe/Paris':'FR','Europe/Madrid':'ES','Atlantic/Canary':'ES','Africa/Ceuta':'ES','Europe/Warsaw':'PL','Europe/Budapest':'HU','Europe/London':'GB','Europe/Belfast':'GB','America/New_York':'US','America/Chicago':'US','America/Denver':'US','America/Los_Angeles':'US','America/Phoenix':'US','America/Anchorage':'US','America/Detroit':'US','America/Boise':'US','America/Juneau':'US','Pacific/Honolulu':'US'};
+const HELPTZ={'Europe/Amsterdam':'NL','Europe/Brussels':'BE','Europe/Berlin':'DE','Europe/Busingen':'DE','Europe/Vienna':'AT','Europe/Paris':'FR','Europe/Madrid':'ES','Atlantic/Canary':'ES','Africa/Ceuta':'ES','Europe/Warsaw':'PL','Europe/Budapest':'HU','Europe/London':'GB','Europe/Dublin':'IE','Europe/Zurich':'CH','Europe/Belfast':'GB','America/New_York':'US','America/Chicago':'US','America/Denver':'US','America/Los_Angeles':'US','America/Phoenix':'US','America/Anchorage':'US','America/Detroit':'US','America/Boise':'US','America/Juneau':'US','Pacific/Honolulu':'US'};
 const HELPGP=['Háziorvos vagy gyógyszerész:','nikotinpótlás, leszokást segítő gyógyszer és tanácsadás.'],HELPMY='st';
 function ctryGuess(){try{const z=Intl.DateTimeFormat().resolvedOptions().timeZone;if(z){if(HELPTZ[z])return HELPTZ[z];if(/^America\/(Indiana|Kentucky|North_Dakota)\//.test(z))return'US';return'XX'}}catch(e){}const m=(navigator.language||'').match(/[-_]([A-Za-z]{2})$/);const r=m?m[1].toUpperCase():'';return HELPC[r]?r:'XX'}
 function ctry(){const c=S.settings.country;return c&&(HELPC[c]||c==='XX')?c:ctryGuess()}
