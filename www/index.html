@@ -291,6 +291,7 @@ html.wr-on,html.wr-on body{overflow:hidden}
 
 
 
+
 <section class="card lesc" id="maLesson" hidden><b style="display:block;margin-bottom:2px">🧭 <span id="maLessonT"></span></b><span class="mut" id="maLessonS"></span><div style="margin-top:10px"><button class="btn sm pri" id="maLessonBtn">Megnyitom</button></div></section>
 <section class="card tip" id="quitCard" hidden><b id="quitT"></b><span class="mut" id="quitS"></span><div style="margin-top:8px"><button class="btn sm" id="quitGo">Program</button></div></section>
 <section class="card tip" id="riskTip" hidden><button class="xbtn" data-dis="riskTip" aria-label="Elrejtés mára">×</button><b>💡 Pötty tippje</b><span id="riskTxt"></span></section>
@@ -468,6 +469,8 @@ details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;f
 <!--FEAT2-STAT--><section class="card" id="yrCard"><h2>🗓️ Az éved egy pillantásra</h2><p class="mut" id="yrSum"></p><div id="yrScroll"><div class="yr-wrap"><span></span><div id="yrMon"></div><div id="yrWd"></div><div id="yrGrid"></div></div></div>
 <div class="yr-leg"><span><i style="background:var(--mint)"></i>tiszta nap</span><span><i style="background:#ffd2c5"></i>a kereten belül</span><span><i style="background:var(--acc)"></i>a kereten felül</span></div><p id="yrInfo" class="mut">Koppints egy napra a részletekért.</p></section>
 <section class="card" id="whenCard"><h2>⏰ Mikor a legnehezebb?</h2><div id="whenGrid"></div><p class="mut" id="whenTxt" style="margin-top:10px"></p><button class="btn sm pri" id="whenGo" hidden>🛟 B-terv írása</button></section><!--/FEAT2-STAT-->
+
+
 
 
 
@@ -662,6 +665,7 @@ h1,h2,h3{line-height:1.15}
 
 
 
+
 <!--FEAT2-THEME--><section class="card" id="themeCard"><h2>🌓 Megjelenés</h2><p class="mut">A sötét téma este kíméli a szemed.</p><div class="thm"><button class="btn sm" data-theme="auto">Automatikus</button><button class="btn sm" data-theme="light">☀️ Világos</button><button class="btn sm" data-theme="dark">🌙 Sötét</button></div><div style="margin-top:12px"><button class="btn sm" id="wnBtn">✨ Újdonságok</button></div></section><!--/FEAT2-THEME-->
 <section class="card"><h2>🌐 Nyelv</h2><div class="row langs"><button class="btn" data-lang="en">🇬🇧 English</button><button class="btn" data-lang="de">🇩🇪 Deutsch</button><button class="btn" data-lang="es">🇪🇸 Español</button><button class="btn" data-lang="fr">🇫🇷 Français</button><button class="btn" data-lang="hu">🇭🇺 Magyar</button><button class="btn" data-lang="nl">🇳🇱 Nederlands</button><button class="btn" data-lang="pl">🇵🇱 Polski</button></div></section>
 <section class="card">
@@ -754,6 +758,8 @@ h1,h2,h3{line-height:1.15}
   <div class="kp" id="kp"></div>
   <button class="lnk" id="pinForgot">Elfelejtettem</button><button class="lnk" id="pinCancel" hidden>Mégse</button>
 </div></div>
+
+
 
 
 
@@ -2202,7 +2208,7 @@ function paintYear(){const el=$('yrGrid');if(!el)return;const now=new Date(),end
     h+=`<i class="${c}${k===today?' t':''}${k===yrSel?' sel':''}" data-k="${k}" style="grid-row:${wd+1};grid-column:${col}"></i>`}
   $('yrMon').innerHTML=ml;$('yrMon').style.gridTemplateColumns=`repeat(${col},13px)`;el.style.gridTemplateColumns=`repeat(${col},13px)`;el.innerHTML=h;
   $('yrSum').textContent=`Az elmúlt évben: ${cnt.z} tiszta nap, ${cnt.l+cnt.h} nap, amikor előfordult.`;
-  const sc=$('yrScroll');if(!sc.dataset.init){sc.dataset.init=1;requestAnimationFrame(()=>sc.scrollLeft=sc.scrollWidth)}
+  const sc=$('yrScroll');if(!sc.dataset.init&&sc.clientWidth){sc.dataset.init=1;requestAnimationFrame(()=>sc.scrollLeft=sc.scrollWidth)}
   const wl=$('yrWd');if(!wl.innerHTML)wl.innerHTML=[0,2,4,6].map(i=>`<span style="grid-row:${i+1}">${new Date(2026,0,5+i).toLocaleDateString(LOC,{weekday:'short'})}</span>`).join('')}
 $('yrGrid').onclick=e=>{const c=e.target.closest('i[data-k]');if(!c)return;yrSel=c.dataset.k;const ent=S.log[yrSel],d=pd(yrSel).toLocaleDateString(LOC,{weekday:'long',month:'long',day:'numeric'});
   $('yrInfo').textContent=!ent?`${d}: nincs beírva`:ent.n===0?`${d}: tiszta nap 🌱`:`${d}: ${tr(FX2.unit.replace('{0}',ent.n))}`;
@@ -2254,6 +2260,7 @@ $('wnX').onclick=()=>$('wn').hidden=true;$('wnBtn').onclick=()=>wnOpen(true);
 if(S.wnSeen!==WNV){if(Object.keys(S.log).length>=3&&S.onb)setTimeout(()=>{if(document.querySelector('.ov:not([hidden])'))return;wnOpen()},1800);else{S.wnSeen=WNV;persist()}}
 
 {const _r=render;render=function(s){_r(s);try{paintYear()}catch(e){}try{paintWhen()}catch(e){}}}
+{const _g=go;go=function(t){_g(t);if(t==='stat')try{paintYear()}catch(e){}}}
 try{paintYear();paintWhen()}catch(e){}
 /*FEAT2-END*/
 }
