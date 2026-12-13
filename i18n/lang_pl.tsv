@@ -589,7 +589,7 @@ A leggyakoribb kiváltó ok a héten: {0}. A B-terved rá: {1}	Najczęstszy wyzw
 A leggyakoribb kiváltó ok a héten: {0}. Írj rá egy ha–akkor tervet a Sóvárgás fülön!	Najczęstszy wyzwalacz w tym tygodniu: {0}. Napisz na to plan „jeśli–to” na karcie Głód!
 Jövő heti tipp: folytasd a programot, a következő lecke: {0}.	Rada na przyszły tydzień: kontynuuj program, następna lekcja to: {0}.
 Jövő heti tipp: nézd át az eszköztáradat a Program fülön.	Rada na przyszły tydzień: przejrzyj swój zestaw narzędzi na karcie Program.
-A widgetről beírva: {0} bejegyzés ✓	Zapisane z widżetu: {0} wpis(ów) ✓
+A widgetről beírva: {0} bejegyzés ✓	Zapisane z widżetu: {0} {p0|wpis|wpisy|wpisów} ✓
 3 tiszta nap	3 czyste dni
 3 legyőzött hullám	3 pokonane fale
 3 program-lecke	3 lekcje programu
@@ -659,7 +659,7 @@ Gondos gazdi	Troskliwy opiekun
 10 etetés	10 karmień
 Játékos	Gracz
 10 lejátszott játék	10 rozegranych gier
-Eddig {0} hullámot vészeltél át, {1} alkalommal nem sikerült.	Do tej pory pokonane fale: {0}, a {1} raz(y) się nie udało.
+Eddig {0} hullámot vészeltél át, {1} alkalommal nem sikerült.	Do tej pory pokonane fale: {0}, a {1} {p1|raz|razy|razy} się nie udało.
 Állítsd be az erősséget, és indítsd az órát.	Ustaw siłę i włącz minutnik.
 Nyelv	Język
 Mit mutatnak az adataid?	Co pokazują Twoje dane?
@@ -906,8 +906,8 @@ Csinálj ma valamit a kezeddel: rajzolj, főzz vagy barkácsolj.	Zaprojektuj lub
 Sóvárgáskor vegyél 5 lassú, mély levegőt, mintha cigit szívnál, csak füst nélkül.	Gdy dopada głód, zapytaj siebie: czego tak naprawdę teraz potrzebuję?
 Csipi-fióka	Mały Pötty
 Csip-csirip! (ez örömöt jelent)	Pötty-pötty! (to znaczy radość)
-Ma eddig: {0} szál.	Dziś do tej pory: {0} raz(y).
-Ma eddig: {0} szál. Napi keret: {1}.	Dziś do tej pory: {0} raz(y). Dzienny limit: {1}.
+Ma eddig: {0} szál.	Dziś do tej pory: {0} {p0|raz|razy|razy}.
+Ma eddig: {0} szál. Napi keret: {1}.	Dziś do tej pory: {0} {p0|raz|razy|razy}. Dzienny limit: {1}.
 Válaszd ki, füstmentes nap volt-e, vagy dohányoztál.	Wybierz, czy to był czysty dzień, czy było użycie.
 Letelt az 5 perc! Állítsd be, most mennyire erős, és nyomd meg az „Elmúlt” gombot.	Minęło 10 minut! Ustaw, jak silny jest teraz, i dotknij „Minęło”.
 Egy szünet-ötleted: {0}	Twój plan na wieczór: {0}
@@ -981,8 +981,8 @@ Hány szálat szívsz egy átlagos napon?	Ile papierosów palisz w przeciętny d
 Hány szál?	Ile papierosów?
 Dohányoztam	Było palenie
 Válaszd ki, füstmentes nap volt-e, vagy dohányoztál.	Wybierz, czy to był dzień bez dymu, czy było palenie.
-Ma eddig: {0} szál.	Dziś do tej pory: {0} papieros(y).
-Ma eddig: {0} szál. Napi keret: {1}.	Dziś do tej pory: {0} papieros(y). Dzienny limit: {1}.
+Ma eddig: {0} szál.	Dziś do tej pory: {0} {p0|papieros|papierosy|papierosów}.
+Ma eddig: {0} szál. Napi keret: {1}.	Dziś do tej pory: {0} {p0|papieros|papierosy|papierosów}. Dzienny limit: {1}.
 Még nincs adat. A +1 szál gombbal beírt cigaretták idejét itt látod majd.	Brak danych. Pojawią się tu papierosy zapisane przyciskiem +1.
 🚬 Szál	🚬 Papierosy
 Kevesebb szál, mint múlt héten. Ez a jó irány, csak így tovább!	Mniej papierosów niż w zeszłym tygodniu. To dobry kierunek, tak trzymaj!
@@ -1092,7 +1092,7 @@ Koppints, hogy Pötty szárnyra keljen.	Dotknij, aby Pötty wystartował.
 Repülj át a füstfelhők közötti réseken!	Przelatuj przez przerwy między chmurami dymu!
 Cigitörő játék	Gra Łowca petów
 Repülés játék	Gra w latanie
-{0} szál	{0} papieros(y)
+{0} szál	{0} {p0|papieros|papierosy|papierosów}
 Ország	Kraj
 Más ország	Inny kraj
 Háziorvos:	Lekarz rodzinny:

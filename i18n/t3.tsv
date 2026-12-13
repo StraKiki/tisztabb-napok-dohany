@@ -149,7 +149,7 @@ A leggyakoribb kiváltó ok a héten: {0}. A B-terved rá: {1}	Most common trigg
 A leggyakoribb kiváltó ok a héten: {0}. Írj rá egy ha–akkor tervet a Sóvárgás fülön!	Most common trigger this week: {0}. Write an if–then plan for it on the Cravings tab!	Meest voorkomende aanleiding deze week: {0}. Schrijf er een als–dan-plan voor op het tabblad Trek!
 Jövő heti tipp: folytasd a programot, a következő lecke: {0}.	Tip for next week: keep going with the program, the next lesson is: {0}.	Tip voor volgende week: ga verder met het programma, de volgende les is: {0}.
 Jövő heti tipp: nézd át az eszköztáradat a Program fülön.	Tip for next week: look over your toolkit on the Program tab.	Tip voor volgende week: bekijk je gereedschapskist op het tabblad Programma.
-A widgetről beírva: {0} bejegyzés ✓	Logged from the widget: {0} entry/entries ✓	Ingevuld via de widget: {0} notitie(s) ✓
+A widgetről beírva: {0} bejegyzés ✓	Logged from the widget: {0} {p0|entry|entries} ✓	Ingevuld via de widget: {0} {p0|notitie|notities} ✓
 3 tiszta nap	3 clean days	3 schone dagen
 3 legyőzött hullám	3 beaten waves	3 overwonnen golven
 3. szint	level 3	niveau 3
@@ -223,7 +223,7 @@ Gondos gazdi	Caring owner	Zorgzame baas
 Játékos	Player	Speler
 10 lejátszott játék	10 games played	10 spellen gespeeld
 Még nincs adat. Ha beírsz egy szálat, jelöld meg, mi váltotta ki.	No data yet. When you log a time, mark what triggered it.	Nog geen gegevens. Vink bij het invullen aan wat de aanleiding was.
-Eddig {0} hullámot vészeltél át, {1} alkalommal nem sikerült.	So far you've ridden out {0} waves, and {1} time(s) it didn't work.	Tot nu toe heb je {0} golven doorstaan, {1} keer lukte het niet.
+Eddig {0} hullámot vészeltél át, {1} alkalommal nem sikerült.	So far you've ridden out {0} {p0|wave|waves}, and {1} {p1|time|times} it didn't work.	Tot nu toe heb je {0} {p0|golf|golven} doorstaan, {1} keer lukte het niet.
 Állítsd be az erősséget, és indítsd az órát.	Set the strength and start the timer.	Stel de sterkte in en start de timer.
 Nyelv	Language	Taal
 Mit mutatnak az adataid?	What does your data show?	Wat laten je gegevens zien?

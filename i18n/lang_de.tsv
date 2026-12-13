@@ -394,7 +394,7 @@ cél: {0}	Ziel: {0}
 most	jetzt
 −{0} h	−{0} W
 Ha a Sóvárgás fülön lemérsz egy hullámot, itt látod majd, mennyit csillapodik.	Miss im Tab „Verlangen“ eine Welle, dann siehst du hier, wie stark sie abklingt.
-{0} hullámból {1}-at vészeltél át. Átlagosan {2}-es erősségről {3}-re csillapodott.	Du hast {1} von {0} Wellen überstanden. Im Schnitt sanken sie von {2} auf {3}.
+{0} hullámból {1}-at vészeltél át. Átlagosan {2}-es erősségről {3}-re csillapodott.	Du hast {1} von {0} {p0|Welle|Wellen} überstanden. Im Schnitt sanken sie von {2} auf {3}.
 Kezdetben	Am Anfang
 A végén	Am Ende
 A hét legnehezebb napja eddig: {0}. Arra a napra tervezz előre programot.	Dein bisher schwierigster Wochentag: {0}. Plane für diesen Tag etwas im Voraus.
@@ -409,7 +409,7 @@ Eddig kb. €{0} maradt a zsebedben. Adj meg egy célt, és figyeld, ahogy telik
 €{0} / €{1}. Megvan! Jutalmazd meg magad. 🎉	{0} € / {1} €. Geschafft! Gönn es dir. 🎉
 Spórolási cél elmentve 💶	Sparziel gespeichert 💶
 Pötty új színt kapott! ✨	Pötty hat eine neue Farbe! ✨
-{0} bontatlan doboz	{0} ungeöffnete Box(en)
+{0} bontatlan doboz	{0} {p0|ungeöffnete Box|ungeöffnete Boxen}
 A dobozban: {0} {1}! Pötty már viseli is.	In der Box: {0} {1}! Pötty trägt es schon.
 Minden kiegészítőd megvan! Pötty nagyon büszke rád. 🎉	Du hast alle Accessoires gesammelt! Pötty ist richtig stolz auf dich. 🎉
 Doboz kibontva! 🎁	Box geöffnet! 🎁
@@ -589,7 +589,7 @@ A leggyakoribb kiváltó ok a héten: {0}. A B-terved rá: {1}	Häufigster Ausl�
 A leggyakoribb kiváltó ok a héten: {0}. Írj rá egy ha–akkor tervet a Sóvárgás fülön!	Häufigster Auslöser diese Woche: {0}. Schreib im Tab „Verlangen“ einen Wenn-dann-Plan dafür!
 Jövő heti tipp: folytasd a programot, a következő lecke: {0}.	Tipp für nächste Woche: Mach mit dem Programm weiter, die nächste Lektion ist: {0}.
 Jövő heti tipp: nézd át az eszköztáradat a Program fülön.	Tipp für nächste Woche: Schau dir deinen Werkzeugkasten im Tab „Programm“ an.
-A widgetről beírva: {0} bejegyzés ✓	Über das Widget eingetragen: {0} Eintrag/Einträge ✓
+A widgetről beírva: {0} bejegyzés ✓	Über das Widget eingetragen: {0} {p0|Eintrag|Einträge} ✓
 3 tiszta nap	3 freie Tage
 3 legyőzött hullám	3 überstandene Wellen
 3 program-lecke	3 Programmlektionen
@@ -659,7 +659,7 @@ Gondos gazdi	Fürsorglicher Besitzer
 10 etetés	10 Fütterungen
 Játékos	Spieler
 10 lejátszott játék	10 Spiele gespielt
-Eddig {0} hullámot vészeltél át, {1} alkalommal nem sikerült.	Bisher hast du {0} Wellen überstanden, und {1} Mal hat es nicht geklappt.
+Eddig {0} hullámot vészeltél át, {1} alkalommal nem sikerült.	Bisher hast du {0} {p0|Welle|Wellen} überstanden, und {1} Mal hat es nicht geklappt.
 Állítsd be az erősséget, és indítsd az órát.	Stell die Stärke ein und starte den Timer.
 Nyelv	Sprache
 Mit mutatnak az adataid?	Was zeigen deine Daten?
@@ -912,7 +912,7 @@ Válaszd ki, füstmentes nap volt-e, vagy dohányoztál.	Wähle, ob es ein freie
 Letelt az 5 perc! Állítsd be, most mennyire erős, és nyomd meg az „Elmúlt” gombot.	10 Minuten sind um! Stell ein, wie stark es jetzt ist, und tippe auf „Es ist vorbei“.
 Egy szünet-ötleted: {0}	Dein Abendplan: {0}
 Még nincs adat. A +1 szál gombbal beírt alkalmak idejét itt látod majd.	Noch keine Daten. Was du mit der +1-Taste einträgst, erscheint hier.
-{0} hullámot mértél eddig. Legközelebb próbáld végig az 5 percet!	Du hast bisher {0} Wellen gemessen. Versuch beim nächsten Mal, die vollen 10 Minuten durchzuhalten!
+{0} hullámot mértél eddig. Legközelebb próbáld végig az 5 percet!	Du hast bisher {0} {p0|Welle|Wellen} gemessen. Versuch beim nächsten Mal, die vollen 10 Minuten durchzuhalten!
 Füstmentes napokon átlagosan {0}, dohányzós napokon {1} a hangulatod (1–5 skálán).	Deine Stimmung liegt an freien Tagen im Schnitt bei {0} und an Konsumtagen bei {1} (Skala 1–5).
 A maradék cigit kidobtam, vagy nehezen elérhető helyre tettem	Ich habe meinen Vorrat weggeworfen, verschenkt oder schwer erreichbar verstaut
 Az öngyújtókat és a hamutartókat eltettem vagy kidobtam	Ich habe mein Zubehör (Papers, Grinder, Feuerzeug) weggeräumt oder weggeworfen
@@ -981,8 +981,8 @@ Hány szálat szívsz egy átlagos napon?	Wie viele Zigaretten rauchst du an ein
 Hány szál?	Wie viele Zigaretten?
 Dohányoztam	Ich habe geraucht
 Válaszd ki, füstmentes nap volt-e, vagy dohányoztál.	Wähle, ob es ein rauchfreier Tag war oder ob du geraucht hast.
-Ma eddig: {0} szál.	Heute bisher: {0} Zigarette(n).
-Ma eddig: {0} szál. Napi keret: {1}.	Heute bisher: {0} Zigarette(n). Tageslimit: {1}.
+Ma eddig: {0} szál.	Heute bisher: {0} {p0|Zigarette|Zigaretten}.
+Ma eddig: {0} szál. Napi keret: {1}.	Heute bisher: {0} {p0|Zigarette|Zigaretten}. Tageslimit: {1}.
 Még nincs adat. A +1 szál gombbal beírt cigaretták idejét itt látod majd.	Noch keine Daten. Zigaretten, die du mit der +1-Taste einträgst, erscheinen hier.
 🚬 Szál	🚬 Zigaretten
 Kevesebb szál, mint múlt héten. Ez a jó irány, csak így tovább!	Weniger Zigaretten als letzte Woche. Die Richtung stimmt, weiter so!
@@ -1031,7 +1031,7 @@ Könnyebb légzés, több energia, jobb ízek és illatok. A régi szokáshelyze
 A sóvárgás hullámként jön, és általában néhány perc alatt elmúlik.	Das Verlangen kommt wie eine Welle und vergeht meist innerhalb weniger Minuten.
 Ez önsegítő alkalmazás, nem orvosi eszköz. A leszokásban a háziorvos és a gyógyszerész is sokat segíthet. Vészhelyzetben hívd a 112-t.	Dies ist eine Selbsthilfe-App, kein Medizinprodukt. Hausarzt und Apotheke können beim Aufhören viel helfen. Im Notfall wähle 112.
 Letelt az 5 perc! Állítsd be, most mennyire erős, és nyomd meg az „Elmúlt” gombot.	5 Minuten sind um! Stell ein, wie stark es jetzt ist, und tippe auf „Es ist vorbei“.
-{0} hullámot mértél eddig. Legközelebb próbáld végig az 5 percet!	Du hast bisher {0} Wellen gemessen. Versuch beim nächsten Mal, die vollen 5 Minuten durchzuhalten!
+{0} hullámot mértél eddig. Legközelebb próbáld végig az 5 percet!	Du hast bisher {0} {p0|Welle|Wellen} gemessen. Versuch beim nächsten Mal, die vollen 5 Minuten durchzuhalten!
 A dohányzásról leszokásban a legtöbb bizonyíték a viselkedéses támogatás és a gyógyszeres segítség (nikotinpótlás, vareniklin, citizin) együttes alkalmazására van. A nikotintartalmú e-cigaretta is növeli az esélyt. A program a viselkedéses módszerekből épül fel: motiváció, ha–akkor tervek, ingerkontroll, jutalmazás és visszaesés-megelőzés.	Beim Rauchstopp ist die Kombination aus verhaltensbezogener Unterstützung und Medikamenten (Nikotinersatz, Vareniclin, Cytisin) am besten belegt. Auch nikotinhaltige E-Zigaretten verbessern die Chancen. Das Programm besteht aus verhaltensbezogenen Methoden: Motivation, Wenn-dann-Pläne, Reizkontrolle, Belohnungen und Rückfallprävention.
 <p>Az első lépés tisztázni, miért akarsz változtatni. A saját szavaiddal leírt okok sokkal erősebbek, mint amit mások mondanak.</p><p>Írd le őket. Ezek lesznek a horgonyaid a nehéz pillanatokban, és Pötty is emlékeztetni fog rájuk.</p>	<p>Der erste Schritt ist, dir klarzumachen, warum du etwas ändern willst. Gründe in deinen eigenen Worten sind viel stärker als das, was andere dir sagen.</p><p>Schreib sie auf. Das werden deine Anker in schweren Momenten, und auch Pötty erinnert dich daran.</p>
 2. ok, pl. könnyebben kapok levegőt	Grund 2, z. B. ich atme leichter
@@ -1092,7 +1092,7 @@ Koppints, hogy Pötty szárnyra keljen.	Tippe, damit Pötty abhebt.
 Repülj át a füstfelhők közötti réseken!	Flieg durch die Lücken zwischen den Rauchwolken!
 Cigitörő játék	Spiel Kippen-Jagd
 Repülés játék	Flugspiel
-{0} szál	{0} Zigarette(n)
+{0} szál	{0} {p0|Zigarette|Zigaretten}
 Ország	Land
 Más ország	Anderes Land
 Háziorvos:	Hausarzt:

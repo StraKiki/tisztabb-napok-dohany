@@ -36,8 +36,8 @@ Szia! Így fognak kinézni az emlékeztetők.	Hi! This is what your reminders wi
 Adatok és minták	Stats and patterns	Cijfers en patronen
 Ma még nincs bejegyzés. Egy koppintás elég.	Nothing logged today yet. One tap is enough.	Vandaag nog niets ingevuld. Eén tik is genoeg.
 Ma tiszta nap van beírva. 🌱	Today is logged as a clean day. 🌱	Vandaag staat als schone dag genoteerd. 🌱
-Ma eddig: {0} szál.	So far today: {0} time(s).	Tot nu toe vandaag: {0} keer.
-Ma eddig: {0} szál. Napi keret: {1}.	So far today: {0} time(s). Daily limit: {1}.	Tot nu toe vandaag: {0} keer. Daglimiet: {1}.
+Ma eddig: {0} szál.	So far today: {0} {p0|time|times}.	Tot nu toe vandaag: {0} keer.
+Ma eddig: {0} szál. Napi keret: {1}.	So far today: {0} {p0|time|times}. Daily limit: {1}.	Tot nu toe vandaag: {0} keer. Daglimiet: {1}.
 Beírva. Köszönöm, hogy őszinte vagy.	Logged. Thank you for being honest.	Genoteerd. Bedankt voor je eerlijkheid.
 +1 beírva. Az őszinteség is XP-t ér.	+1 logged. Honesty earns XP too.	+1 genoteerd. Eerlijkheid levert ook XP op.
 💚 Megcsúszás, nem visszaesés. {0} tiszta napod van mögötted, ez nem veszett el. A terved: {1}	💚 A slip, not a relapse. You have {0} clean days behind you, and they're not lost. Your plan: {1}	💚 Een uitglijder, geen terugval. Je hebt {0} schone dagen achter je, die zijn niet verloren. Je plan: {1}
@@ -96,8 +96,8 @@ most	now	nu
 −{0} h	−{0} w	−{0} w
 Még nincs adat. A +1 szál gombbal beírt alkalmak idejét itt látod majd.	No data yet. Times you log with the +1 button will show up here.	Nog geen gegevens. Keren die je met de +1-knop invult, verschijnen hier.
 Ha a Sóvárgás fülön lemérsz egy hullámot, itt látod majd, mennyit csillapodik.	Measure a wave on the Cravings tab and you'll see here how much it calms down.	Meet een golf op het tabblad Trek, dan zie je hier hoeveel hij afneemt.
-{0} hullámból {1}-at vészeltél át. Átlagosan {2}-es erősségről {3}-re csillapodott.	You rode out {1} of {0} waves. On average they dropped from {2} to {3}.	Je hebt {1} van de {0} golven doorstaan. Gemiddeld zakten ze van {2} naar {3}.
-{0} hullámot mértél eddig. Legközelebb próbáld végig az 5 percet!	You've measured {0} waves so far. Next time, try to last the full 10 minutes!	Je hebt tot nu toe {0} golven gemeten. Probeer volgende keer de volle 10 minuten!
+{0} hullámból {1}-at vészeltél át. Átlagosan {2}-es erősségről {3}-re csillapodott.	You rode out {1} of {0} {p0|wave|waves}. On average they dropped from {2} to {3}.	Je hebt {1} van de {0} {p0|golf|golven} doorstaan. Gemiddeld zakten ze van {2} naar {3}.
+{0} hullámot mértél eddig. Legközelebb próbáld végig az 5 percet!	You've measured {0} {p0|wave|waves} so far. Next time, try to last the full 10 minutes!	Je hebt tot nu toe {0} {p0|golf|golven} gemeten. Probeer volgende keer de volle 10 minuten!
 Kezdetben	At the start	Aan het begin
 A végén	At the end	Aan het eind
 Füstmentes napokon átlagosan {0}, dohányzós napokon {1} a hangulatod (1–5 skálán).	Your mood averages {0} on clean days and {1} on days you used (scale 1–5).	Je humeur is gemiddeld {0} op schone dagen en {1} op dagen dat je gebruikte (schaal 1–5).
@@ -113,7 +113,7 @@ Eddig kb. €{0} maradt a zsebedben. Adj meg egy célt, és figyeld, ahogy telik
 €{0} / €{1}. Megvan! Jutalmazd meg magad. 🎉	€{0} / €{1}. You did it! Treat yourself. 🎉	€{0} / €{1}. Gelukt! Trakteer jezelf. 🎉
 Spórolási cél elmentve 💶	Savings goal saved 💶	Spaardoel opgeslagen 💶
 Pötty új színt kapott! ✨	Pötty has a new colour! ✨	Pötty heeft een nieuwe kleur! ✨
-{0} bontatlan doboz	{0} unopened box(es)	{0} ongeopende doos/dozen
+{0} bontatlan doboz	{0} unopened {p0|box|boxes}	{0} ongeopende {p0|doos|dozen}
 A dobozban: {0} {1}! Pötty már viseli is.	In the box: {0} {1}! Pötty is already wearing it.	In de doos: {0} {1}! Pötty draagt het al.
 Minden kiegészítőd megvan! Pötty nagyon büszke rád. 🎉	You've collected every accessory! Pötty is really proud of you. 🎉	Je hebt alle accessoires! Pötty is heel trots op je. 🎉
 Doboz kibontva! 🎁	Box opened! 🎁	Doos geopend! 🎁

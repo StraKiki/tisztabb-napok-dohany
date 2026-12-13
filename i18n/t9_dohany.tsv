@@ -14,8 +14,8 @@ Mennyibe kerül egy doboz (20 szál)? (€)	How much does a pack (20) cost? (€
 Hány szál?	How many cigarettes?	Hoeveel sigaretten?
 Dohányoztam	I smoked	Ik heb gerookt
 Válaszd ki, füstmentes nap volt-e, vagy dohányoztál.	Choose whether it was a smoke-free day or you smoked.	Kies of het een rookvrije dag was of dat je hebt gerookt.
-Ma eddig: {0} szál.	So far today: {0} cigarette(s).	Tot nu toe vandaag: {0} sigaret(ten).
-Ma eddig: {0} szál. Napi keret: {1}.	So far today: {0} cigarette(s). Daily limit: {1}.	Tot nu toe vandaag: {0} sigaret(ten). Daglimiet: {1}.
+Ma eddig: {0} szál.	So far today: {0} {p0|cigarette|cigarettes}.	Tot nu toe vandaag: {0} {p0|sigaret|sigaretten}.
+Ma eddig: {0} szál. Napi keret: {1}.	So far today: {0} {p0|cigarette|cigarettes}. Daily limit: {1}.	Tot nu toe vandaag: {0} {p0|sigaret|sigaretten}. Daglimiet: {1}.
 Még nincs adat. A +1 szál gombbal beírt cigaretták idejét itt látod majd.	No data yet. Cigarettes you log with the +1 button will show up here.	Nog geen gegevens. Sigaretten die je met de +1-knop invult, verschijnen hier.
 🚬 Szál	🚬 Cigarettes	🚬 Sigaretten
 Kevesebb szál, mint múlt héten. Ez a jó irány, csak így tovább!	Fewer cigarettes than last week. That's the right direction, keep going!	Minder sigaretten dan vorige week. Dat is de goede richting, ga zo door!
@@ -71,7 +71,7 @@ Könnyebb légzés, több energia, jobb ízek és illatok. A régi szokáshelyze
 A sóvárgás hullámként jön, és általában néhány perc alatt elmúlik.	A craving comes like a wave and usually passes within a few minutes.	Trek komt als een golf en gaat meestal binnen een paar minuten voorbij.
 Ez önsegítő alkalmazás, nem orvosi eszköz. A leszokásban a háziorvos és a gyógyszerész is sokat segíthet. Vészhelyzetben hívd a 112-t.	This is a self-help app, not a medical device. Your GP and pharmacist can help a lot with quitting. In an emergency, call 112.	Dit is een zelfhulpapp, geen medisch hulpmiddel. Je huisarts en apotheker kunnen veel helpen bij het stoppen. Bel in een noodgeval 112.
 Letelt az 5 perc! Állítsd be, most mennyire erős, és nyomd meg az „Elmúlt” gombot.	5 minutes are up! Set how strong it is now and tap “It passed”.	De 5 minuten zijn om! Stel in hoe sterk het nu is en tik op “Voorbij”.
-{0} hullámot mértél eddig. Legközelebb próbáld végig az 5 percet!	You've measured {0} waves so far. Next time, try to last the full 5 minutes!	Je hebt tot nu toe {0} golven gemeten. Probeer volgende keer de volle 5 minuten!
+{0} hullámot mértél eddig. Legközelebb próbáld végig az 5 percet!	You've measured {0} {p0|wave|waves} so far. Next time, try to last the full 5 minutes!	Je hebt tot nu toe {0} {p0|golf|golven} gemeten. Probeer volgende keer de volle 5 minuten!
 A dohányzásról leszokásban a legtöbb bizonyíték a viselkedéses támogatás és a gyógyszeres segítség (nikotinpótlás, vareniklin, citizin) együttes alkalmazására van. A nikotintartalmú e-cigaretta is növeli az esélyt. A program a viselkedéses módszerekből épül fel: motiváció, ha–akkor tervek, ingerkontroll, jutalmazás és visszaesés-megelőzés.	For quitting smoking, the strongest evidence is for combining behavioural support with medication (nicotine replacement, varenicline, cytisine). Nicotine e-cigarettes also improve the odds. The program is built from behavioural methods: motivation, if–then plans, stimulus control, rewards and relapse prevention.	Bij stoppen met roken is er het meeste bewijs voor gedragsmatige ondersteuning samen met medicijnen (nicotinevervangers, varenicline, cytisine). Een e-sigaret met nicotine vergroot ook de kans. Het programma is opgebouwd uit gedragsmethodes: motivatie, als–dan-plannen, prikkelcontrole, belonen en terugvalpreventie.
 <p>Az első lépés tisztázni, miért akarsz változtatni. A saját szavaiddal leírt okok sokkal erősebbek, mint amit mások mondanak.</p><p>Írd le őket. Ezek lesznek a horgonyaid a nehéz pillanatokban, és Pötty is emlékeztetni fog rájuk.</p>	<p>The first step is to get clear on why you want to change. Reasons written in your own words are much stronger than what others tell you.</p><p>Write them down. These will be your anchors in hard moments, and Pötty will remind you of them too.</p>	<p>De eerste stap: helder krijgen waarom je wilt veranderen. Redenen in je eigen woorden zijn veel sterker dan wat anderen zeggen.</p><p>Schrijf ze op. Dit worden je ankers in moeilijke momenten, en Pötty herinnert je er ook aan.</p>
 2. ok, pl. könnyebben kapok levegőt	Reason 2, e.g. I breathe more easily	Reden 2, bijv. ik kan makkelijker ademen
@@ -234,7 +234,7 @@ Tiszta nap	Clean day	Schone dag
 Szín	Colour	Kleur
 Mentve ✓	Saved ✓	Opgeslagen ✓
 ✓ A változások maguktól mentődnek.	✓ Changes are saved automatically.	✓ Wijzigingen worden automatisch opgeslagen.
-{0} szál	{0} cigarette(s)	{0} sigaret(ten)
+{0} szál	{0} {p0|cigarette|cigarettes}	{0} {p0|sigaret|sigaretten}
 Elrejtés mára	Hide for today	Verberg voor vandaag
 Később	Later	Later
 Egy hét múlva szólok újra.	I'll remind you again in a week.	Over een week herinner ik je weer.

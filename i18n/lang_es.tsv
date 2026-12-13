@@ -394,7 +394,7 @@ cél: {0}	objetivo: {0}
 most	ahora
 −{0} h	−{0} s
 Ha a Sóvárgás fülön lemérsz egy hullámot, itt látod majd, mennyit csillapodik.	Mide una ola en la pestaña Ganas y aquí verás cuánto se calma.
-{0} hullámból {1}-at vészeltél át. Átlagosan {2}-es erősségről {3}-re csillapodott.	Superaste {1} de {0} olas. De media bajaron de {2} a {3}.
+{0} hullámból {1}-at vészeltél át. Átlagosan {2}-es erősségről {3}-re csillapodott.	Superaste {1} de {0} {p0|ola|olas}. De media bajaron de {2} a {3}.
 Kezdetben	Al principio
 A végén	Al final
 A hét legnehezebb napja eddig: {0}. Arra a napra tervezz előre programot.	Tu día de la semana más difícil hasta ahora: {0}. Planea algo con antelación para ese día.
@@ -409,7 +409,7 @@ Eddig kb. €{0} maradt a zsebedben. Adj meg egy célt, és figyeld, ahogy telik
 €{0} / €{1}. Megvan! Jutalmazd meg magad. 🎉	{0} € / {1} €. ¡Lo conseguiste! Date el gusto. 🎉
 Spórolási cél elmentve 💶	Objetivo de ahorro guardado 💶
 Pötty új színt kapott! ✨	¡Pötty tiene un color nuevo! ✨
-{0} bontatlan doboz	{0} caja(s) sin abrir
+{0} bontatlan doboz	{0} {p0|caja|cajas} sin abrir
 A dobozban: {0} {1}! Pötty már viseli is.	En la caja: ¡{0} {1}! Pötty ya lo lleva puesto.
 Minden kiegészítőd megvan! Pötty nagyon büszke rád. 🎉	¡Has reunido todos los accesorios! Pötty está muy orgulloso de ti. 🎉
 Doboz kibontva! 🎁	¡Caja abierta! 🎁
@@ -589,7 +589,7 @@ A leggyakoribb kiváltó ok a héten: {0}. A B-terved rá: {1}	Desencadenante m�
 A leggyakoribb kiváltó ok a héten: {0}. Írj rá egy ha–akkor tervet a Sóvárgás fülön!	Desencadenante más habitual esta semana: {0}. ¡Escribe un plan «si… entonces» para eso en la pestaña Ganas!
 Jövő heti tipp: folytasd a programot, a következő lecke: {0}.	Consejo para la semana que viene: sigue con el programa; la próxima lección es: {0}.
 Jövő heti tipp: nézd át az eszköztáradat a Program fülön.	Consejo para la semana que viene: repasa tu caja de herramientas en la pestaña Programa.
-A widgetről beírva: {0} bejegyzés ✓	Registrado desde el widget: {0} entrada(s) ✓
+A widgetről beírva: {0} bejegyzés ✓	Registrado desde el widget: {0} {p0|entrada|entradas} ✓
 3 tiszta nap	3 días limpios
 3 legyőzött hullám	3 olas superadas
 3 program-lecke	3 lecciones del programa
@@ -659,7 +659,7 @@ Gondos gazdi	Dueño atento
 10 etetés	10 comidas
 Játékos	Jugador
 10 lejátszott játék	10 partidas jugadas
-Eddig {0} hullámot vészeltél át, {1} alkalommal nem sikerült.	Hasta ahora has superado {0} olas, y {1} vez/veces no funcionó.
+Eddig {0} hullámot vészeltél át, {1} alkalommal nem sikerült.	Hasta ahora has superado {0} {p0|ola|olas}, y {1} {p1|vez|veces} no funcionó.
 Állítsd be az erősséget, és indítsd az órát.	Ajusta la fuerza e inicia el temporizador.
 Nyelv	Idioma
 Mit mutatnak az adataid?	¿Qué muestran tus datos?
@@ -906,13 +906,13 @@ Csinálj ma valamit a kezeddel: rajzolj, főzz vagy barkácsolj.	Diseña o impri
 Sóvárgáskor vegyél 5 lassú, mély levegőt, mintha cigit szívnál, csak füst nélkül.	Cuando aparezcan las ganas, pregúntate: ¿qué necesito de verdad ahora mismo?
 Csipi-fióka	Bebé Pötty
 Csip-csirip! (ez örömöt jelent)	¡Pötty-pötty! (eso significa alegría)
-Ma eddig: {0} szál.	Hoy, hasta ahora: {0} vez/veces.
-Ma eddig: {0} szál. Napi keret: {1}.	Hoy, hasta ahora: {0} vez/veces. Límite diario: {1}.
+Ma eddig: {0} szál.	Hoy, hasta ahora: {0} {p0|vez|veces}.
+Ma eddig: {0} szál. Napi keret: {1}.	Hoy, hasta ahora: {0} {p0|vez|veces}. Límite diario: {1}.
 Válaszd ki, füstmentes nap volt-e, vagy dohányoztál.	Elige si fue un día limpio o si consumiste.
 Letelt az 5 perc! Állítsd be, most mennyire erős, és nyomd meg az „Elmúlt” gombot.	¡Han pasado 10 minutos! Indica qué fuerza tienen ahora y toca «Ya pasó».
 Egy szünet-ötleted: {0}	Tu plan para la noche: {0}
 Még nincs adat. A +1 szál gombbal beírt alkalmak idejét itt látod majd.	Aún no hay datos. Las veces que registres con el botón +1 aparecerán aquí.
-{0} hullámot mértél eddig. Legközelebb próbáld végig az 5 percet!	Hasta ahora has medido {0} olas. ¡La próxima vez intenta aguantar los 10 minutos completos!
+{0} hullámot mértél eddig. Legközelebb próbáld végig az 5 percet!	Hasta ahora has medido {0} {p0|ola|olas}. ¡La próxima vez intenta aguantar los 10 minutos completos!
 Füstmentes napokon átlagosan {0}, dohányzós napokon {1} a hangulatod (1–5 skálán).	Tu ánimo medio es de {0} en los días limpios y de {1} en los días de consumo (escala 1–5).
 A maradék cigit kidobtam, vagy nehezen elérhető helyre tettem	He tirado lo que tenía, lo he regalado o lo he puesto en un sitio de difícil acceso
 Az öngyújtókat és a hamutartókat eltettem vagy kidobtam	He guardado o tirado mis utensilios (papel, grinder, mechero)
@@ -981,8 +981,8 @@ Hány szálat szívsz egy átlagos napon?	¿Cuántos cigarrillos fumas en un dí
 Hány szál?	¿Cuántos cigarrillos?
 Dohányoztam	He fumado
 Válaszd ki, füstmentes nap volt-e, vagy dohányoztál.	Elige si fue un día sin humo o si fumaste.
-Ma eddig: {0} szál.	Hoy, hasta ahora: {0} cigarrillo(s).
-Ma eddig: {0} szál. Napi keret: {1}.	Hoy, hasta ahora: {0} cigarrillo(s). Límite diario: {1}.
+Ma eddig: {0} szál.	Hoy, hasta ahora: {0} {p0|cigarrillo|cigarrillos}.
+Ma eddig: {0} szál. Napi keret: {1}.	Hoy, hasta ahora: {0} {p0|cigarrillo|cigarrillos}. Límite diario: {1}.
 Még nincs adat. A +1 szál gombbal beírt cigaretták idejét itt látod majd.	Aún no hay datos. Los cigarrillos que registres con el botón +1 aparecerán aquí.
 🚬 Szál	🚬 Cigarrillos
 Kevesebb szál, mint múlt héten. Ez a jó irány, csak így tovább!	Menos cigarrillos que la semana pasada. Vas en la buena dirección, ¡sigue así!
@@ -1031,7 +1031,7 @@ Könnyebb légzés, több energia, jobb ízek és illatok. A régi szokáshelyze
 A sóvárgás hullámként jön, és általában néhány perc alatt elmúlik.	Las ganas llegan como una ola y suelen pasar en pocos minutos.
 Ez önsegítő alkalmazás, nem orvosi eszköz. A leszokásban a háziorvos és a gyógyszerész is sokat segíthet. Vészhelyzetben hívd a 112-t.	Esta es una app de autoayuda, no un producto sanitario. Tu médico de cabecera y tu farmacéutico pueden ayudarte mucho a dejarlo. En caso de emergencia, llama al 112.
 Letelt az 5 perc! Állítsd be, most mennyire erős, és nyomd meg az „Elmúlt” gombot.	¡Han pasado 5 minutos! Indica qué fuerza tienen ahora y toca «Ya pasó».
-{0} hullámot mértél eddig. Legközelebb próbáld végig az 5 percet!	Hasta ahora has medido {0} olas. ¡La próxima vez intenta aguantar los 5 minutos completos!
+{0} hullámot mértél eddig. Legközelebb próbáld végig az 5 percet!	Hasta ahora has medido {0} {p0|ola|olas}. ¡La próxima vez intenta aguantar los 5 minutos completos!
 A dohányzásról leszokásban a legtöbb bizonyíték a viselkedéses támogatás és a gyógyszeres segítség (nikotinpótlás, vareniklin, citizin) együttes alkalmazására van. A nikotintartalmú e-cigaretta is növeli az esélyt. A program a viselkedéses módszerekből épül fel: motiváció, ha–akkor tervek, ingerkontroll, jutalmazás és visszaesés-megelőzés.	Para dejar de fumar, lo que cuenta con más respaldo es combinar el apoyo conductual con medicación (terapia sustitutiva de nicotina, vareniclina, citisina). Los cigarrillos electrónicos con nicotina también mejoran las probabilidades. El programa se compone de métodos conductuales: motivación, planes «si… entonces», control de estímulos, recompensas y prevención de recaídas.
 <p>Az első lépés tisztázni, miért akarsz változtatni. A saját szavaiddal leírt okok sokkal erősebbek, mint amit mások mondanak.</p><p>Írd le őket. Ezek lesznek a horgonyaid a nehéz pillanatokban, és Pötty is emlékeztetni fog rájuk.</p>	<p>El primer paso es tener claro por qué quieres cambiar. Las razones escritas con tus propias palabras tienen mucha más fuerza que lo que te digan los demás.</p><p>Escríbelas. Serán tus anclas en los momentos difíciles, y Pötty también te las recordará.</p>
 2. ok, pl. könnyebben kapok levegőt	Razón 2, p. ej., respiro mejor
@@ -1092,7 +1092,7 @@ Koppints, hogy Pötty szárnyra keljen.	Toca para que Pötty despegue.
 Repülj át a füstfelhők közötti réseken!	¡Vuela por los huecos entre las nubes de humo!
 Cigitörő játék	Juego Caza cigarrillos
 Repülés játék	Juego de volar
-{0} szál	{0} cigarrillo(s)
+{0} szál	{0} {p0|cigarrillo|cigarrillos}
 Ország	País
 Más ország	Otro país
 Háziorvos:	Médico de cabecera:
