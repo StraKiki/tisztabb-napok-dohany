@@ -19,7 +19,6 @@ Teljesítettem!	C’est fait !
 Az adataid csak ezen a telefonon vannak. Mentsd el őket egy fájlba (pl. Google Drive-ra), hogy ne vesszenek el.	Tes données ne se trouvent que sur ce téléphone. Enregistre-les dans un fichier (par ex. sur Google Drive) pour ne pas les perdre.
 Mentés most	Sauvegarder maintenant
 tiszta	sans
-a kereten belül	dans la limite
 a keret felett	au-dessus de la limite
 📝 jegyzet	📝 note
 📝 Jegyzet	📝 Note
@@ -189,7 +188,6 @@ Ide illeszd be az exportált adatokat…	Colle ici tes données exportées…
 Kevesebb	Moins
 Több	Plus
 Hogy ment a nap? Mi segített?	Comment s’est passée la journée ? Qu’est-ce qui a aidé ?
-Jegyzet	Note
 Valami hiba történt, de az adataid biztonságban vannak.	Un problème est survenu, mais tes données sont en sécurité.
 Unalom	Ennui
 Stressz	Stress
@@ -681,7 +679,6 @@ Mikor esik a legjobban?	Quand l’apprécies-tu le plus ?
 Van valami, ami zavar benne? (nem kötelező)	Y a-t-il quelque chose qui te gêne ? (facultatif)
 Írj legalább egy dolgot.	Écris au moins une chose.
 Mikor és miért?	Quand et pourquoi ?
-Kiváltó okok	Déclencheurs
 A napod ritmusa	Ton rythme quotidien
 Minták	Schémas
 Mit veszel észre? (nem kötelező)	Que remarques-tu ? (facultatif)
@@ -715,7 +712,6 @@ Amit észrevettél	Ce que tu as remarqué
 Cél: leszokás 🌱 Állíts be kilépési napot is, ha szeretnél.	Objectif : arrêter 🌱 Fixe aussi un jour d’arrêt si tu veux.
 Cél: mérséklés 📉 Itt választhatod ki, mennyivel kevesebbet.	Objectif : réduire 📉 Choisis ici de combien.
 vagy pontosan:	ou exactement :
-Időpontok	Heures
 + Időpont	+ Heure
 Időpont	Heure
 Nincs rögzített időpont.	Aucune heure enregistrée.
@@ -1170,6 +1166,55 @@ Az utolsó alkalom óta: {0}	Depuis la dernière fois : {0}
 Ha újra előfordul, az idővonal újraindul, de amit közben megtanultál, az megmarad.	Si ça arrive à nouveau, la frise repart de zéro, mais ce que tu as appris reste.
 Honnan tudjuk?	D’où viennent ces infos ?
 Átlagos tapasztalatok kutatásokból. Mindenkinél másképp alakul, és ez nem orvosi tanács.	Des résultats typiques issus de la recherche. Chacun est différent, et ceci n’est pas un avis médical.
+SOS – azonnali segítség	SOS – aide immédiate
+Az éved egy pillantásra	Ton année en un coup d’œil
+Mikor a legnehezebb?	Quand est-ce le plus dur ?
+Megjelenés	Apparence
+Táblázat (CSV)	Tableur (CSV)
+Újdonságok	Nouveautés
+Ez a lecke még zárva van.	Cette leçon est encore verrouillée.
+Funkciók	Fonctions
+Leckék	Leçons
+Saját jegyzetek	Tes notes
+Gyors elérés	Accès rapide
+Nincs találat. Próbálj rövidebb szót.	Aucun résultat. Essaie un mot plus court.
+Az elmúlt évben: {0} tiszta nap, {1} nap, amikor előfordult.	Sur l’année écoulée : {0} {p0|jour sans|jours sans}, {1} {p1|jour|jours} où c’est arrivé.
+{0}: nincs beírva	{0} : non noté
+{0}: tiszta nap 🌱	{0} : jour sans 🌱
+Ha a +1 gombbal írod be, itt kirajzolódik, a hét melyik napján és melyik napszakban a legnehezebb.	Si tu notes avec le bouton +1, tu verras ici quel jour de la semaine et quel moment de la journée sont les plus durs.
+Legtöbbször: {0}, {1}–{2} óra között. Tervezz erre az időre valami mást!	Le plus souvent : {0}, entre {1} h et {2} h. Prévois autre chose pour ce moment-là !
+Dátum	Date
+Mennyiség	Quantité
+Kiváltó okok	Déclencheurs
+Hangulat (1–5)	Humeur (1–5)
+Időpontok	Heures
+Jegyzet	Note
+Táblázat kész ✓	Tableur prêt ✓
+Az exportálás nem sikerült.	L’export n’a pas fonctionné.
+Idővonal az utolsó alkalom óta, kutatásokra építve.	Une frise depuis la dernière fois, fondée sur la recherche.
+Az egész éved egyetlen képen, napról napra.	Toute ton année en une image, jour après jour.
+Megmutatja, melyik nap és napszak a legkockázatosabb.	Montre quel jour et quel moment sont les plus à risque.
+Kereső	Recherche
+Keress funkciót, leckét vagy a saját jegyzeteidben.	Trouve une fonction ou une leçon, ou cherche dans tes notes.
+Gesztusok	Gestes
+Húzd oldalra az ujjad a fülek közti váltáshoz. Az app ikonját hosszan nyomva: SOS, +1, tiszta nap.	Glisse sur le côté pour changer d’onglet. Appui long sur l’icône de l’appli : SOS, +1 et jour sans.
+Sötét téma	Thème sombre
+Válaszd ki a Beállításokban: automatikus, világos vagy sötét.	Choisis-le dans les réglages : automatique, clair ou sombre.
+Az adataid táblázatként, például orvosnak vagy saját elemzéshez.	Tes données en tableur, par exemple pour ton médecin ou ta propre analyse.
+Kipróbálom	Essayer
+a kereten belül	dans la limite
+a kereten felül	au-dessus de la limite
+Koppints egy napra a részletekért.	Touche un jour pour les détails.
+B-terv írása	Écrire un plan B
+A sötét téma este kíméli a szemed.	Le thème sombre ménage tes yeux le soir.
+Automatikus	Automatique
+Világos	Clair
+Sötét	Sombre
+Excelben vagy Google Táblázatokban megnyitható, például orvosnak.	S’ouvre dans Excel ou Google Sheets, par exemple pour ton médecin.
+Keress funkciót, leckét, jegyzetet…	Cherche fonctions, leçons, notes…
+Keresés	Rechercher
+Mi újság?	Quoi de neuf ?
+Rendben	D’accord
 Az idővonal a dohányzásról szóló kutatásokon alapul. E-cigarettáról még kevesebb adat van, ezért itt csak a nikotinelvonásra vonatkozó rész látszik.	La frise repose sur des études sur le tabac. On a moins de données sur la vape, donc seule la partie sur le sevrage nicotinique s’affiche ici.
 20 perc	20 minutes
 A pulzusod és a vérnyomásod csökken.	Ton rythme cardiaque et ta tension baissent.

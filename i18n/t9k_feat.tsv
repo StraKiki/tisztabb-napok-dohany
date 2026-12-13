@@ -46,6 +46,55 @@ Az utolsó alkalom óta: {0}	Since the last time: {0}	Sinds de laatste keer: {0}
 Ha újra előfordul, az idővonal újraindul, de amit közben megtanultál, az megmarad.	If it happens again, the timeline restarts, but what you’ve learned stays with you.	Gebeurt het weer, dan begint de tijdlijn opnieuw, maar wat je geleerd hebt, blijft.
 Honnan tudjuk?	How do we know?	Hoe weten we dit?
 Átlagos tapasztalatok kutatásokból. Mindenkinél másképp alakul, és ez nem orvosi tanács.	Typical findings from research. Everyone is different, and this isn’t medical advice.	Gemiddelde bevindingen uit onderzoek. Bij iedereen gaat het anders, en dit is geen medisch advies.
+SOS – azonnali segítség	SOS – instant help	SOS – directe hulp
+Az éved egy pillantásra	Your year at a glance	Je jaar in één oogopslag
+Mikor a legnehezebb?	When is it hardest?	Wanneer is het het moeilijkst?
+Megjelenés	Appearance	Weergave
+Táblázat (CSV)	Spreadsheet (CSV)	Spreadsheet (CSV)
+Újdonságok	What’s new	Nieuw
+Ez a lecke még zárva van.	This lesson is still locked.	Deze les is nog vergrendeld.
+Funkciók	Features	Functies
+Leckék	Lessons	Lessen
+Saját jegyzetek	Your own notes	Je eigen notities
+Gyors elérés	Quick access	Snel naar
+Nincs találat. Próbálj rövidebb szót.	No results. Try a shorter word.	Geen resultaten. Probeer een korter woord.
+Az elmúlt évben: {0} tiszta nap, {1} nap, amikor előfordult.	In the past year: {0} clean {p0|day|days}, {1} {p1|day|days} when it happened.	Afgelopen jaar: {0} schone {p0|dag|dagen}, {1} {p1|dag|dagen} waarop het gebeurde.
+{0}: nincs beírva	{0}: not logged	{0}: niet ingevuld
+{0}: tiszta nap 🌱	{0}: clean day 🌱	{0}: schone dag 🌱
+Ha a +1 gombbal írod be, itt kirajzolódik, a hét melyik napján és melyik napszakban a legnehezebb.	If you log with the +1 button, this shows which day of the week and time of day is hardest.	Als je met de +1-knop invult, zie je hier op welke dag en welk moment van de dag het het moeilijkst is.
+Legtöbbször: {0}, {1}–{2} óra között. Tervezz erre az időre valami mást!	Most often: {0}, between {1}:00 and {2}:00. Plan something else for that time!	Meestal: {0}, tussen {1}:00 en {2}:00. Plan voor dat moment iets anders!
+Dátum	Date	Datum
+Mennyiség	Amount	Aantal
+Kiváltó okok	Triggers	Aanleidingen
+Hangulat (1–5)	Mood (1–5)	Stemming (1–5)
+Időpontok	Times	Tijdstippen
+Jegyzet	Note	Notitie
+Táblázat kész ✓	Spreadsheet ready ✓	Spreadsheet klaar ✓
+Az exportálás nem sikerült.	Export didn’t work.	Exporteren is niet gelukt.
+Idővonal az utolsó alkalom óta, kutatásokra építve.	A timeline since the last time, based on research.	Een tijdlijn sinds de laatste keer, gebaseerd op onderzoek.
+Az egész éved egyetlen képen, napról napra.	Your whole year in one picture, day by day.	Je hele jaar in één beeld, dag voor dag.
+Megmutatja, melyik nap és napszak a legkockázatosabb.	Shows which day and time of day are the riskiest.	Laat zien welke dag en welk moment het riskantst zijn.
+Kereső	Search	Zoeken
+Keress funkciót, leckét vagy a saját jegyzeteidben.	Find a feature or a lesson, or search your own notes.	Zoek een functie of les, of zoek in je eigen notities.
+Gesztusok	Gestures	Gebaren
+Húzd oldalra az ujjad a fülek közti váltáshoz. Az app ikonját hosszan nyomva: SOS, +1, tiszta nap.	Swipe sideways to switch tabs. Long-press the app icon for SOS, +1 and clean day.	Veeg opzij om van tabblad te wisselen. Houd het app-icoon ingedrukt voor SOS, +1 en schone dag.
+Sötét téma	Dark theme	Donker thema
+Válaszd ki a Beállításokban: automatikus, világos vagy sötét.	Choose it in Settings: automatic, light or dark.	Kies in Instellingen: automatisch, licht of donker.
+Az adataid táblázatként, például orvosnak vagy saját elemzéshez.	Your data as a spreadsheet, for example for your doctor or your own analysis.	Je gegevens als spreadsheet, bijvoorbeeld voor je arts of eigen analyse.
+Kipróbálom	Try it	Proberen
+a kereten belül	within limit	binnen limiet
+a kereten felül	over limit	boven limiet
+Koppints egy napra a részletekért.	Tap a day for details.	Tik op een dag voor details.
+B-terv írása	Write a backup plan	Plan B maken
+A sötét téma este kíméli a szemed.	The dark theme is easier on your eyes in the evening.	Het donkere thema is ’s avonds prettiger voor je ogen.
+Automatikus	Automatic	Automatisch
+Világos	Light	Licht
+Sötét	Dark	Donker
+Excelben vagy Google Táblázatokban megnyitható, például orvosnak.	Opens in Excel or Google Sheets, for example for your doctor.	Te openen in Excel of Google Spreadsheets, bijvoorbeeld voor je arts.
+Keress funkciót, leckét, jegyzetet…	Search features, lessons, notes…	Zoek functies, lessen, notities…
+Keresés	Search	Zoeken
+Mi újság?	What’s new?	Wat is er nieuw?
+Rendben	OK	Oké
 Az idővonal a dohányzásról szóló kutatásokon alapul. E-cigarettáról még kevesebb adat van, ezért itt csak a nikotinelvonásra vonatkozó rész látszik.	The timeline is based on research on smoking. There’s less data on vaping, so only the nicotine withdrawal part is shown here.	De tijdlijn is gebaseerd op onderzoek naar roken. Over vapen is minder bekend, daarom zie je hier alleen het deel over nicotineontwenning.
 20 perc	20 minutes	20 minuten
 A pulzusod és a vérnyomásod csökken.	Your heart rate and blood pressure drop.	Je hartslag en bloeddruk dalen.
