@@ -40,6 +40,9 @@ jobs:
       - name: App shortcuts
         run: python3 scripts/shortcuts.py
 
+      - name: In-app review library
+        run: python3 scripts/review_dep.py
+
       - name: App icon and splash
         continue-on-error: true
         run: npx @capacitor/assets generate --android --iconBackgroundColor '#0f3f3b' --splashBackgroundColor '#0f3f3b' --splashBackgroundColorDark '#0f3f3b'
