@@ -34,8 +34,7 @@ public class WidgetBridgePlugin extends Plugin {
     @PluginMethod
     public void takeShortcut(PluginCall call) {
         JSObject r = new JSObject();
-        r.put("a", MainActivity.pendingShortcut);
-        MainActivity.pendingShortcut = null;
+        r.put("a", MainActivity.take());
         call.resolve(r);
     }
 }
