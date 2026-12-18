@@ -101,6 +101,8 @@ jobs:
         if: env.UPLOAD_KEY_PASS != ''
         run: |
           sed -i 's/const PLAY=false;/const PLAY=true;/' www/index.html
+          sed -i 's/const BILLING=false,/const BILLING=true,/' www/index.html
+          grep -q 'const BILLING=true,' www/index.html
           grep -q 'const PLAY=true;' www/index.html
           sed -i '/SCHEDULE_EXACT_ALARM/d' android/app/src/main/AndroidManifest.xml
           npx cap sync android
